@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>950</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gipsofila - Dashboard</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="spacing">
+     <number>20</number>
+    </property>
+    <property name="leftMargin">
+     <number>30</number>
+    </property>
+    <property name="topMargin">
+     <number>30</number>
+    </property>
+    <property name="rightMargin">
+     <number>30</number>
+    </property>
+    <property name="bottomMargin">
+     <number>30</number>
+    </property>
+    
+    <!-- Yuqori panel: Sarlavha va Qo'shish tugmasi -->
+    <item>
+     <layout class="QHBoxLayout" name="headerLayout">
+      <item>
+       <widget class="QLabel" name="lbl_title">
+        <property name="text">
+         <string>Mavjud Testlar paneli</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="headerSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_add_test">
+        <property name="text">
+         <string>+ Yangi Test Qo'shish</string>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    
+    <!-- Kartochkalar sig'adigan Scroll Area -->
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents">
+       <layout class="QGridLayout" name="gridLayout">
+        <property name="spacing">
+         <number>20</number>
+        </property>
+        
+        <!-- ================= CARD 1 START ================= -->
+        <item row="0" column="0">
+         <widget class="QFrame" name="card_1">
+          <property name="minimumSize">
+           <size>
+            <width>280</width>
+            <height>180</height>
+           </size>
+          </property>
+          <layout class="QVBoxLayout" name="card1_layout">
+           <property name="spacing">
+            <number>10</number>
+           </property>
+           
+           <!-- Card Header (Title, Qalamcha va O'chirish) -->
+           <item>
+            <layout class="QHBoxLayout" name="card1_header">
+             <item>
+              <widget class="QLabel" name="card1_title">
+               <property name="text">
+                <string>Matematika API Test</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="card1_header_spacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_edit_1">
+               <property name="text">
+                <string>✏️</string>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_delete_1">
+               <property name="text">
+                <string>🗑️</string>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           
+           <!-- Card About -->
+           <item>
+            <widget class="QLabel" name="card1_about">
+             <property name="text">
+              <string>Linear differensial tenglamalar va ehtimollar nazariyasi bo'yicha yakuniy nazorat testi.</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           
+           <item>
+            <spacer name="spacer1">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+            </spacer>
+           </item>
+           
+           <!-- Card Footer -->
+           <item>
+            <layout class="QHBoxLayout" name="card1_footer">
+             <item>
+              <widget class="QLabel" name="card1_count">
+               <property name="text">
+                <string>📋 40 ta savol</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="card1_price">
+               <property name="text">
+                <string>99,000 UZS</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <!-- ================= CARD 1 END ================= -->
+
+        <!-- ================= CARD 2 START ================= -->
+        <item row="0" column="1">
+         <widget class="QFrame" name="card_2">
+          <property name="minimumSize">
+           <size>
+            <width>280</width>
+            <height>180</height>
+           </size>
+          </property>
+          <layout class="QVBoxLayout" name="card2_layout">
+           <property name="spacing">
+            <number>10</number>
+           </property>
+           
+           <!-- Card Header (Title, Qalamcha va O'chirish) -->
+           <item>
+            <layout class="QHBoxLayout" name="card2_header">
+             <item>
+              <widget class="QLabel" name="card2_title">
+               <property name="text">
+                <string>Python Advanced Test</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="card2_header_spacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_edit_2">
+               <property name="text">
+                <string>✏️</string>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_delete_2">
+               <property name="text">
+                <string>🗑️</string>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           
+           <!-- Card About -->
+           <item>
+            <widget class="QLabel" name="card2_about">
+             <property name="text">
+              <string>Asinxron dasturlash, multithreading va xavfsiz backend arxitekturasi bo'yicha agentlik imtihoni.</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           
+           <item>
+            <spacer name="spacer2">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+            </spacer>
+           </item>
+           
+           <!-- Card Footer -->
+           <item>
+            <layout class="QHBoxLayout" name="card2_footer">
+             <item>
+              <widget class="QLabel" name="card2_count">
+               <property name="text">
+                <string>📋 25 ta savol</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="card2_price">
+               <property name="text">
+                <string>Bepul</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <!-- ================= CARD 2 END ================= -->
+        <item row="1" column="0">
+         <widget class="QFrame" name="card_2">
+          <property name="minimumSize">
+           <size>
+            <width>280</width>
+            <height>180</height>
+           </size>
+          </property>
+          <layout class="QVBoxLayout" name="card2_layout">
+           <property name="spacing">
+            <number>10</number>
+           </property>
+           
+           <!-- Card Header (Title, Qalamcha va O'chirish) -->
+           <item>
+            <layout class="QHBoxLayout" name="card2_header">
+             <item>
+              <widget class="QLabel" name="card2_title">
+               <property name="text">
+                <string>Python Advanced Test</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="card2_header_spacer">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_edit_2">
+               <property name="text">
+                <string>✏️</string>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_delete_2">
+               <property name="text">
+                <string>🗑️</string>
+               </property>
+               <property name="cursor">
+                <cursorShape>PointingHandCursor</cursorShape>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           
+           <!-- Card About -->
+           <item>
+            <widget class="QLabel" name="card2_about">
+             <property name="text">
+              <string>Asinxron dasturlash, multithreading va xavfsiz backend arxitekturasi bo'yicha agentlik imtihoni.</string>
+             </property>
+             <property name="wordWrap">
+              <bool>true</bool>
+             </property>
+            </widget>
+           </item>
+           
+           <item>
+            <spacer name="spacer2">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+            </spacer>
+           </item>
+           
+           <!-- Card Footer -->
+           <item>
+            <layout class="QHBoxLayout" name="card2_footer">
+             <item>
+              <widget class="QLabel" name="card2_count">
+               <property name="text">
+                <string>📋 25 ta savol</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="card2_price">
+               <property name="text">
+                <string>Bepul</string>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+
+       </layout>
+      </widget>
+     </widget>
+    </item>
+    
+    <!-- Pastki boshqaruv paneli (Mator statuslari uchun) -->
+    <item>
+     <layout class="QHBoxLayout" name="bottomControlLayout">
+      <item>
+       <widget class="QLabel" name="label_status">
+        <property name="text">
+         <string>Tizim tayyor.</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="bottomSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_start">
+        <property name="text">
+         <string>Oqimni Yoqish</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_stop">
+        <property name="text">
+         <string>To'xtatish</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    
+   </layout>
+  </widget>
+ </widget>
+</ui>

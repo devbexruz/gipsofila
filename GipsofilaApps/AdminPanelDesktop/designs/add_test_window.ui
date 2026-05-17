@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AddTestWindow</class>
+ <widget class="QDialog" name="AddTestWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>550</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gipsofila - Yangi Test Qo'shish</string>
+  </property>
+  <layout class="QVBoxLayout" name="dialogLayout">
+   <property name="spacing">
+    <number>20</number>
+   </property>
+   <property name="leftMargin">
+    <number>35</number>
+   </property>
+   <property name="topMargin">
+    <number>35</number>
+   </property>
+   <property name="rightMargin">
+    <number>35</number>
+   </property>
+   <property name="bottomMargin">
+    <number>35</number>
+   </property>
+   
+   <!-- Oyna sarlavhasi -->
+   <item>
+    <widget class="QLabel" name="lbl_form_title">
+     <property name="text">
+      <string>Yangi Test Yaratish</string>
+     </property>
+    </widget>
+   </item>
+   
+   <!-- Forma elementlari -->
+   <item>
+    <layout class="QVBoxLayout" name="formLayout">
+     <property name="spacing">
+      <number>15</number>
+     </property>
+     
+     <!-- 1. Sarlavha Input -->
+     <item>
+      <layout class="QVBoxLayout" name="layout_title">
+       <property name="spacing">
+        <number>5</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="lbl_test_title">
+         <property name="text">
+          <string>Test sarlavhasi</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLineEdit" name="input_title">
+         <property name="placeholderText">
+          <string>Masalan: Matematika API Test</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     
+     <!-- 2. Haqida / Tarif Input -->
+     <item>
+      <layout class="QVBoxLayout" name="layout_about">
+       <property name="spacing">
+        <number>5</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="lbl_test_about">
+         <property name="text">
+          <string>Test haqida qisqacha ma'lumot</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTextEdit" name="input_about">
+         <property name="placeholderText">
+          <string>Test maqsadi, qamrab oladigan mavzulari haqida batafsil yozing...</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     
+     <!-- 3. Narxi va Savollar soni (Yonma-yon layout) -->
+     <item>
+      <layout class="QHBoxLayout" name="layout_row">
+       <property name="spacing">
+        <number>15</number>
+       </property>
+       
+       <!-- Narxi -->
+       <item>
+        <layout class="QVBoxLayout" name="layout_price">
+         <property name="spacing">
+          <number>5</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="lbl_test_price">
+           <property name="text">
+            <string>Narxi (UZS)</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="input_price">
+           <property name="placeholderText">
+            <string>Masalan: 99,000 yoki Bepul</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       
+       <!-- Savollar soni -->
+       <item>
+        <layout class="QVBoxLayout" name="layout_count">
+         <property name="spacing">
+          <number>5</number>
+         </property>
+         <item>
+          <widget class="QLabel" name="lbl_test_count">
+           <property name="text">
+            <string>Savollar soni</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="input_count">
+           <property name="placeholderText">
+            <string>Masalan: 30</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </item>
+       
+      </layout>
+     </item>
+    </layout>
+   </item>
+   
+   <item>
+    <spacer name="formSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+    </spacer>
+   </item>
+   
+   <!-- Pastki boshqaruv tugmalari -->
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <item>
+      <spacer name="btnSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_cancel">
+       <property name="text">
+        <string>Bekor qilish</string>
+       </property>
+       <property name="cursor">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btn_save_test">
+       <property name="text">
+        <string>Saqlash</string>
+       </property>
+       <property name="cursor">
+        <cursorShape>PointingHandCursor</cursorShape>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   
+  </layout>
+ </widget>
+</ui>
