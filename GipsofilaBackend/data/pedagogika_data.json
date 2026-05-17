@@ -1,0 +1,2205 @@
+[
+    {
+        "savol": "Pedagogik g‘oyalar taraqqiyoti qadimgi jamiyatlarda qaysi omillar bilan eng kuchli bog‘liq bo‘lgan?",
+        "A": "Ijtimoiy tuzum, mehnat taqsimoti va diniy-falsafiy qarashlar",
+        "B": "Iqlim o‘zgarishlari va migratsiya jarayonlari",
+        "C": "Harbiy yurishlar va davlatlararo ittifoqlar",
+        "D": "Savdo aloqalarining rivojlanishi"
+    },
+    {
+        "savol": "“Avesto”dagi tarbiya tizimi zamonaviy milliy tarbiya konsepsiyasi bilan qaysi jihatdan eng ko‘proq mushtarak?",
+        "A": "Ezgu fikr, ezgu so‘z, ezgu amal tamoyillarining ustuvorligi",
+        "B": "Texnologiyalashtirilgan o‘quv jarayonini qo‘llashi",
+        "C": "O‘qitishning raqamli modellari",
+        "D": "Modulli ta’limga asoslanishi"
+    },
+    {
+        "savol": "Shumer “edubba” maktablarining asosiy vazifasi nima edi?",
+        "A": "Davlat boshqaruvini yurita oladigan savodli kishilarni tayyorlash",
+        "B": "Harbiy boshliqlarni tayyorlash",
+        "C": "Diniy oqimlar uchun ruhoniylar yetishtirish",
+        "D": "Falsafiy maktablar uchun bilimdonlar tayyorlash"
+    },
+    {
+        "savol": "“Avesto” ta’limotidagi jismoniy tarbiya g‘oyalari qaysi bugungi kompetensiya bilan uyg‘unlashadi?",
+        "A": "Ijtimoiy faol va sog‘lom turmush tarzini shakllantirish kompetensiyasi",
+        "B": "Axborot bilan ishlash kompetensiyasi",
+        "C": "Milliy o‘zlikni anglash kompetensiyasi",
+        "D": "Innovatsion fikrlash kompetensiyasi"
+    },
+    {
+        "savol": "Konfutsiy ta’limotidagi asosiy pedagogik tamoyil qaysi?",
+        "A": "Insoniylik, axloqiylik va burchni ado etish tamoyili",
+        "B": "O‘quvchilarning mustaqil laboratoriya ishlarini kuchaytirish",
+        "C": "Qat’iy jazolash tizimiga asoslanish",
+        "D": "Yakka tartibda o‘qitish usulini qo‘llash"
+    },
+    {
+        "savol": "Ibtidoiy jamiyatda bola mehnat tarbiyasini qanday olgan?",
+        "A": "Bevosita amaliy faoliyatga qo‘shilish orqali",
+        "B": "Nazariy ta’lim orqali",
+        "C": "Maxsus maktablarda",
+        "D": "Yozma manbalarni o‘qish orqali"
+    },
+    {
+        "savol": "Qadimgi afsona va dostonlarda qaysi tarbiyaviy g‘oyalar yetakchi bo‘lgan?",
+        "A": "Qahramonlik, mardlik va halollik",
+        "B": "Ishbilarmonlik va uddaburonlik",
+        "C": "Jangovarlik va urushga tayyorlik",
+        "D": "Shirinsuxanlik va tadbirkorlik"
+    },
+    {
+        "savol": "Pedagogik tarixiy manbalarning asosiy uch turi qaysilar?",
+        "A": "Xalq og‘zaki ijodi, yozma meros, arxeologik topilmalar",
+        "B": "Qishloq xo‘jaligi, iqtisodiy, siyosiy",
+        "C": "Falsafiy, iqtisodiy, lingvistik",
+        "D": "Adabiy, badiiy, ijtimoiy"
+    },
+    {
+        "savol": "Zardushtiylik ta’limotida inson kamoloti nimalar orqali belgilanadi?",
+        "A": "Ilm, ezgulik, poklik",
+        "B": "Tana kuchi",
+        "C": "Boylik va mansab",
+        "D": "Qarindoshlik aloqalari"
+    },
+    {
+        "savol": "Qadimgi jamiyatda tarbiyaning shakllanishi nimaga bog‘liq bo‘lgan?",
+        "A": "Mehnat faoliyati va ehtiyojlarga",
+        "B": "Faqat diniy omillarga",
+        "C": "Qonunlar mavjudligiga",
+        "D": "Maxsus maktablar soniga"
+    },
+    {
+        "savol": "Qadimgi davrlarda qaysi ixtiro ta’limning rivojiga kuchli turtki bo‘lgan?",
+        "A": "Qog‘oz ixtiro qilinishi",
+        "B": "G‘isht ishlab chiqarish",
+        "C": "Kompasning ixtiro qilinishi",
+        "D": "Savdo karvonlari"
+    },
+    {
+        "savol": "Qadimgi pedagogik fikrlarning shakllanishiga nima sabab bo‘lgan?",
+        "A": "Insonning o‘zini-anglashi va mehnat jarayoni",
+        "B": "Savdo-sotiqning kengayishi",
+        "C": "Harbiy yurishlar",
+        "D": "Bosqinchi davlatlar siyosati"
+    },
+    {
+        "savol": "Hadis ilmi rivojida Buxoro maktablarining roli qanday edi?",
+        "A": "Hadislarni to‘plash va tasniflash markazi sifatida",
+        "B": "Falsafa ilmiy markazi sifatida",
+        "C": "Iqtisodiy rivojlanish markazi sifatida",
+        "D": "Musiqa va san’at markazi sifatida"
+    },
+    {
+        "savol": "Muhammad ibn-Muso al-Xorazmiy qaysi ilmiy asari bilan algebra fanining rivojiga hissa qo‘shgan?",
+        "A": "Al-jabr va al-muqobala",
+        "B": "Hisob al-hind",
+        "C": "Kitob suratul azz",
+        "D": "Xorazmiy ziji"
+    },
+    {
+        "savol": "Sharq uyg‘onish davrida ilm-fan rivojlanishining asosiy markazi qaysi shahar edi?",
+        "A": "Bag‘dod",
+        "B": "Buxoro",
+        "C": "Nishapur",
+        "D": "Samarqand"
+    },
+    {
+        "savol": "Abu Nasr Forobiy qaysi nom bilan mashhur bo‘lgan?",
+        "A": "Al-Muallim as-soniy",
+        "B": "Muallimi avval",
+        "C": "Birinchi muallim",
+        "D": "Ilk muallim"
+    },
+    {
+        "savol": "Forobiy fikricha, tarbiya jarayoni kim tomonidan tashkil etilishi kerak?",
+        "A": "Hukmdor, ustoz, ota-ona",
+        "B": "Ota-onalar, homiylar",
+        "C": "Jamoa a’zolari tomonidan",
+        "D": "Tengdoshlari ta’sirida"
+    },
+    {
+        "savol": "“Qutadg‘u bilig” asari kim tomonidan yaratilgan?",
+        "A": "Yusuf Xos Hojib",
+        "B": "Nizomiy Ganjaviy",
+        "C": "Ahmad Yugnakiy",
+        "D": "Kaykovus"
+    },
+    {
+        "savol": "Kaykovusning “Qobusnoma” asari qanday janrga mansub?",
+        "A": "Pandnoma",
+        "B": "Lirik she’riyat",
+        "C": "Tarixiy roman",
+        "D": "Doston"
+    },
+    {
+        "savol": "Xalq pedagogikasi asosan qanday manbalarga tayanadi?",
+        "A": "Og‘zaki ijod, urf-odatlar, marosimlar",
+        "B": "Darsliklar va metodik qo‘llanmalar",
+        "C": "Yozma ilmiy maqolalar",
+        "D": "Eksperimental natijalar"
+    },
+    {
+        "savol": "Xalq pedagogikasida tarbiya qanday beriladi?",
+        "A": "Hayotiy tajriba va ibratlar orqali",
+        "B": "Tarbiya haqidagi asarlar asosida",
+        "C": "Yozma manbalar orqali",
+        "D": "Boshqa xalqlarning urf-odatlari asosida"
+    },
+    {
+        "savol": "Quyidagilardan qaysi biri xalq didaktikasining shakllaridan biridir?",
+        "A": "O‘yinlar, qo‘shiqlar, marosimlar",
+        "B": "Faqat laboratoriya ishlari",
+        "C": "Matematik masalala",
+        "D": "Rasmiy dars rejasi"
+    },
+    {
+        "savol": "Ibn Sinoning pedagogik qarashlari nimalarga asoslangan?",
+        "A": "Aql, ilm, tarbiya va salomatlik uyg‘unligiga",
+        "B": "Tibbiyot va tarbiyaning birligiga",
+        "C": "Shaxsning shakllanishi va rivojlanishi birligiga",
+        "D": "Jamiyat qonuniyatlari va odamning fiziologik rivojlanishi birligiga"
+    },
+    {
+        "savol": "Beruniy qanday ilmiy yo‘nalishlarda ijod qilgan?",
+        "A": "Geografiya, geodeziya, minerologiya",
+        "B": "Matematika, tibbiyot, musiqa",
+        "C": "Tibbiyot, musiqa, biologiya",
+        "D": "Fizika va kimyo, axloq"
+    },
+    {
+        "savol": "O‘rta Osiyo mutafakkirlari asarlarida ko‘p uchraydigan pedagogik mavzu qaysi?",
+        "A": "Axloqiy yetuklik",
+        "B": "Harbiy vatanparvarlik",
+        "C": "Iqtisodiy bilimlar",
+        "D": "Qonunchilik"
+    },
+    {
+        "savol": "Ertaklarning pedagogik ahamiyati nimada?",
+        "A": "Bolalarga yaxshilik, halollik, mehnatsevarlikni o‘rgatadi",
+        "B": "Vaqtni mazmunli o‘tkazishda yordam beradi",
+        "C": "Texnik bilimlarini egallashga yordam beradi",
+        "D": "Faqat ko‘ngil ochar vosita sifatida qo‘llaniladi"
+    },
+    {
+        "savol": "Topishmoqlarning shaxs rivojlanishidagi o‘rni nimalardan iborat?",
+        "A": "Mantiqiy fikrlashni rivojlantiradi",
+        "B": "Jismoniy barkamollikka o‘rgatadi",
+        "C": "Xotirani mustahkamlaydi",
+        "D": "Diqqatni barqarorlashtiradi"
+    },
+    {
+        "savol": "Dostonlar orqali shaxsda qanday sifatlar shakllanadi?",
+        "A": "Vatanga sadoqat, jasorat, mehr-shafqat",
+        "B": "Ishbilarmonlik, bilimdonlik, saxiylik",
+        "C": "Uddaburonlik, jismoniy barkamollik",
+        "D": "Hayotga qiziqishni  uyg‘otish"
+    },
+    {
+        "savol": "Qaysi biri xalq og’zaki ijodining pedagogik vositasi emas?",
+        "A": "Roman",
+        "B": "Matal",
+        "C": "Maqol",
+        "D": "Ertak"
+    },
+    {
+        "savol": "“Avesto”dagi qadriyatlar qanday tarbiyaviy yo‘nalishda ko‘rinadi?",
+        "A": "Ezgulik, poklik, tinchlik",
+        "B": "Raqobat, saxiylik, shijoat",
+        "C": "Epchillik, irodaviylik",
+        "D": "Tadbirkorlik, chaqqonlik"
+    },
+    {
+        "savol": "“Avesto”dagi “Yaxshi o‘yla, yaxshi so‘zla, yaxshi ishla” tamoyili nimani anglatadi?",
+        "A": "Axloqiy komillikni",
+        "B": "Jismoniy barkamollikni",
+        "C": "Estetik didni",
+        "D": "Iqtisodiy ko‘nikmalarni"
+    },
+    {
+        "savol": "“Avesto”da ilm va ma’naviyat qanday bog‘liq?",
+        "A": "Bir-birini to‘ldiruvchi tushunchalar sifatida",
+        "B": "Mazmun jihatdan bog‘liq tushunchalar sifatida",
+        "C": "Ma’naviyat insonning ichki dunyosi bilan bog‘liq",
+        "D": "Ma’naviyat faqat marosimga taalluqli"
+    },
+    {
+        "savol": "Maqollar bolalarda qanday ko‘nikmalarni rivojlantiradi?",
+        "A": "Mantiqiy fikrlash va hayotiy mulohaza",
+        "B": "Nutqini rivojlantiradi",
+        "C": "San’atga muhabbatni uyg‘otadi",
+        "D": "Jismoniy barkamollikka chorlaydi"
+    },
+    {
+        "savol": "Masallar nimaga o‘rgatadi?",
+        "A": "Hayotiy saboq va mantiq",
+        "B": "Didaktik o‘yinlarga",
+        "D": "San’at asarlarini"
+    },
+    {
+        "savol": "Qaysi biri mantiqiy fikrlashni kuchaytiruvchi xalq ijod namunasidir?",
+        "A": "Maqol va topishmoq",
+        "B": "Qo‘shiq va raqs",
+        "C": "Raqs va marosimlar",
+        "D": "Ertak va laparlar"
+    },
+    {
+        "savol": "Qaysi biri masalga xos belgi?",
+        "A": "Hayvonlar yoki narsalar orqali ramziy fikr beriladi",
+        "B": "Qahramonlar real hayotdan olingan",
+        "C": "To‘liq ilmiy asoslangan",
+        "D": "Qonuniy fakt"
+    },
+    {
+        "savol": "Dostonlarning xalq pedagogikasidagi o‘rni nimada?",
+        "A": "Tarixiy xotira va axloqiy saboqlar manbai",
+        "B": "Faqat adabiy asar",
+        "C": "Faqat ko‘ngil ochar vosita",
+        "D": "Ilmiy manba"
+    },
+    {
+        "savol": "Afsonalar qanday qadriyatlarni o‘zida mujassam etadi?",
+        "A": "Insoniylik, vatanparvarlik, halollik",
+        "B": "Ishbilarmonlik va uddaburonlik",
+        "C": "Jangovarlik va urushga tayyorlik",
+        "D": "Shirinsuxanlik va tadbirkorlik"
+    },
+    {
+        "savol": "Hadislarda berilgan tarbiyaning asosiy yo‘nalishi nima?",
+        "A": "Halollik, sabr-toqat, mehr-shafqat",
+        "B": "Jismoniy barkamollik",
+        "C": "Fikr erkinligi",
+        "D": "Siyosiy faollik"
+    },
+    {
+        "savol": "Yoshlar tarbiyasida 'ibratli shaxslar' ni ko‘rsatish qanday usulga kiradi?",
+        "A": "Namuna orqali tarbiya",
+        "B": "Rag‘batlantirish",
+        "C": "Jazolash",
+        "D": "Odatlantirish"
+    },
+    {
+        "savol": "Milliy marosimlar yoshlar tarbiyasida qanday rol o‘ynaydi?",
+        "A": "Madaniy, axloqiy qadriyatlarni shakllantiradi",
+        "B": "Faqat ko‘ngilochar",
+        "C": "Moliyaviy tushuncha beradi",
+        "D": "Siyosiy tashviqot"
+    },
+    {
+        "savol": "Xalq pedagogikasi turli madaniyatlar orasidagi qanday qadriyatni targ‘ib qiladi?",
+        "A": "Tinchlik, hurmat va hamjihatlik",
+        "B": "Ishbilarmonlik va o‘zaro raqobat",
+        "C": "Moliyaviy barqarorlik",
+        "D": "Iqtisodiy mustaqillik"
+    },
+    {
+        "savol": "“Madrasa” so‘zining ma’nosi nima?",
+        "A": "Dars o‘tiladigan joy",
+        "B": "Nutq so‘zlanadigan joy",
+        "C": "Amaliyot o‘tkaziladigan joy",
+        "D": "Boshlang‘ich ma’lumot beriladigan joy"
+    },
+    {
+        "savol": "Madrasa ta’limida asosiy majburiy fanlar qaysilar edi?",
+        "A": "Fiqh, tafsir, hadis",
+        "B": "Riyoziyot, handasa, falsafa",
+        "C": "Allomalarning eng sara asarlari",
+        "D": "Axloqiy mazmundagi asarlar"
+    },
+    {
+        "savol": "Jadidchilik davrida boshlang‘ich ta’lim qayerda berilgan?",
+        "A": "Maktabda",
+        "B": "Akademiyada",
+        "C": "Madrasada",
+        "D": "Xalilxonalarda"
+    },
+    {
+        "savol": "IX–XII asrlarda Yevropa ta’lim tizimining asosiy xususiyati nimada edi?",
+        "A": "Ta’lim asosan cherkov nazorati ostida diniy yo‘nalishda olib borildi",
+        "B": "Ilmiy tajribaga asoslangan mustaqil maktablar rivojlandi",
+        "C": "Texnik bilimlar ustuvor bo‘ldi",
+        "D": "Ommaviy majburiy ta’lim joriy etildi"
+    },
+    {
+        "savol": "O‘rta asr sholastik ta’limining asosiy maqsadi nima edi?",
+        "A": "Diniy aqidalarni mantiqiy asoslash va himoya qilish",
+        "B": "Tabiiy fanlarni o‘rgatish va rivojlantirish",
+        "C": "Amaliy kasb-hunar o‘rgatish",
+        "D": "Shaxsiy erkinlikni rivojlantirish"
+    },
+    {
+        "savol": "Yan Amos Komenskiyning “Buyuk didaktika” asarida asosiy g‘oya nima?",
+        "A": "Ta’limni barcha uchun umumiy va tizimli qilish",
+        "B": "Faqat diniy ta’limni rivojlantirish",
+        "C": "Jazoga asoslangan tarbiya usulini qo‘llash",
+        "D": "Faqat zodagonlar uchun ta’lim tashkil etish"
+    },
+    {
+        "savol": "Uyg‘onish davrida pedagogik qarashlarning asosiy o‘zgarishi nimada ko‘rindi?",
+        "A": "Inson shaxsini markazga qo‘ygan gumanistik yondashuv paydo bo‘lishi",
+        "B": "Diniy ta’limning barcha fanlarning asosi bo‘lishi",
+        "C": "Ta’lim mazmunini yangi pedagogik g‘oyalar bilan o‘zgartirilishi",
+        "D": "Maktablarda texnik bilimlarni o‘rgatilishi"
+    },
+    {
+        "savol": "Yan Amos Komenskiy ta’limni qanday tamoyil asosida tashkil etishni taklif qilgan?",
+        "A": "Tizimli, izchil va hamma uchun ochiq ta’lim",
+        "B": "Tasodifiy va individual o‘qitish",
+        "C": "Faqat diniy bilimlarga asoslangan ta’lim",
+        "D": "Faqat yuqori tabaqa uchun ta’lim"
+    },
+    {
+        "savol": "Yan Amos Komenskiy ilgari surgan “pansofiya” g‘oyasining mazmuni nimada?",
+        "A": "Barcha fanlarni yagona tizimda o‘rganish va umumiy ta’lim berish",
+        "B": "Diniy ta’limning barcha fanlarning asosi bo‘lishi",
+        "C": "Ta’lim mazmunini yangi pedagogik g‘oyalar bilan o‘zgartirilishi",
+        "D": "Maktablarda texnik bilimlarni o‘rgatilishi"
+    },
+    {
+        "savol": "Jon Lokk pedagogikasida inson ongiga berilgan asosiy tavsif qaysi?",
+        "A": "Tajriba orqali shakllanadigan “toza taxta”",
+        "B": "Tug‘ma bilimlar yozilgan “oppoq qog‘oz”",
+        "C": "Hayot davomidagi “o‘zgarmas qat’iy qoidalar”",
+        "D": "Guruhiy munosabatlardagi “egiluvchan fikrlar”"
+    },
+    {
+        "savol": "Jon Lokk nazariyasida tarbiyaning asosiy vazifasi nimadan iborat?",
+        "A": "To‘g‘ri odatlar va xulqni shakllantirish orqali shaxsni tarbiyalash",
+        "B": "Tug‘ma qobiliyatni rivojlantirish",
+        "C": "Faqat bilim berish",
+        "D": "Intellektual raqobatni kuchaytirish"
+    },
+    {
+        "savol": "Jan Jak Russo ta’lim jarayonida jamiyatga qanday baho beradi?",
+        "A": "Insonni buzuvchi asosiy omil sifatida ko‘radi",
+        "B": "Shaxs rivojiga yordam beradi",
+        "C": "Har tomonlama mukammal muhit deb hisoblaydi",
+        "D": "Ta’limga ta’siri yo‘q deb biladi"
+    },
+    {
+        "savol": "Jan Jak Russo “Emil yoki tarbiya haqida” asarida qanday pedagogik modelni ilgari suradi?",
+        "A": "Individual, tabiiy rivojlanishga asoslangan tarbiya",
+        "B": "Sinf-dars tizimi",
+        "C": "Harbiy-intizomiy tarbiya",
+        "D": "Diniy ta’lim modeli"
+    },
+    {
+        "savol": "Iogann Genrix Pestalossi ta’lim nazariyasining asosiy yo‘nalishi nimada?",
+        "A": "Bola shaxsini har tomonlama rivojlantirish",
+        "B": "Faqat nazariy bilim berish",
+        "C": "Intizomni kuchaytirish",
+        "D": "Diniy tarbiya berish"
+    },
+    {
+        "savol": "Iogann Genrix Pestalossi tomonidan ilgari surilgan “yurak, aql, qo‘l” konsepsiyasi nimani anglatadi?",
+        "A": "Axloqiy, aqliy va amaliy rivojlanish uyg‘unligi",
+        "B": "Faqat jismoniy tarbiya",
+        "C": "Faqat mehnatga o‘rgatish",
+        "D": "Faqat hissiy tarbiya"
+    },
+    {
+        "savol": "Konstantin Ushinskiy pedagogikasida “xalqchillik” g‘oyasi nimani anglatadi?",
+        "A": "Ta’limni milliy til va qadriyatlarga asoslash",
+        "B": "Faqat xalq og‘zaki ijodini o‘rganish",
+        "C": "Qishloq ta’limini rivojlantirish",
+        "D": "Faqat boshlang‘ich ta’lim berish"
+    },
+    {
+        "savol": "Konstantin Ushinskiy tilni qanday pedagogik vosita sifatida baholaydi?",
+        "A": "Tarbiya va tafakkur rivojining asosiy omili",
+        "B": "Ikkinchi darajali vosita",
+        "C": "Faqat aloqa vositasi",
+        "D": "Faqat yozma nutq uchun zarur"
+    },
+    {
+        "savol": "O‘rta asr universitetlarining asosiy vazifasi nimadan iborat edi?",
+        "A": "Diniy va sxolastik bilimlarni o‘rgatish",
+        "B": "Ilmiy tadqiqotlar olib borish",
+        "C": "Harbiy tayyorgarlik",
+        "D": "Qattiq intizom"
+    },
+    {
+        "savol": "Uyg‘onish davri pedagogikasida qaysi jihat ustuvor bo‘ldi?",
+        "A": "Insonning erkin rivojlanishi va ijodkorligi",
+        "B": "Diniy cheklovlar",
+        "C": "Yangi texnologiyalar paydo bo‘lishida",
+        "D": "Sanoat taraqqiyotida"
+    },
+    {
+        "savol": "Yan Amos Komenskiy “oltin qoida”si nimani anglatadi?",
+        "A": "Sezgi organlari orqali bilim olishni ustuvor qilish",
+        "B": "Faqat eshitish orqali o‘rganish",
+        "C": "Yodlashni kuchaytirish",
+        "D": "Faqat yozma mashqlar"
+    },
+    {
+        "savol": "Jon Lokk fikricha, bolaga qanday tarbiya samaraliroq?",
+        "A": "Rag‘batlantirish va odat shakllantirishga asoslangan",
+        "B": "Qattiq jazoga asoslangan",
+        "C": "Faqat nazariy bilim berish",
+        "D": "To‘liq erkinlik berish"
+    },
+    {
+        "savol": "Jan Jak Russo ta’limida erkinlik tushunchasi nimani anglatadi?",
+        "A": "Tabiiy rivojlanishga to‘sqinlik qilmaslik",
+        "B": "Tartibsizlik",
+        "C": "Maktabdan voz kechish",
+        "D": "Nazoratni kuchaytirish"
+    },
+    {
+        "savol": "Iogann Genrix Pestalossi kimlarga ko‘proq e’tibor qaratgan?",
+        "A": "Ijtimoiy himoyaga muhtoj bolalarga",
+        "B": "Boy tabaqaga",
+        "C": "Harbiylarga",
+        "D": "Olimlarga"
+    },
+    {
+        "savol": "XIX asr pedagogikasining asosiy yo‘nalishi nimada namoyon bo‘ldi?",
+        "A": "Milliy va xalqchil pedagogikaning rivojlanishi",
+        "B": "Diniy va texnik ta’limning kuchayishi",
+        "C": "Ta’lim mazmunining keskin o‘zgarishi",
+        "D": "Tabaqalashtirilgan ta’limning kuchayishi"
+    },
+    {
+        "savol": "Sxolastika qanday metodga asoslangan edi?",
+        "A": "Mantiqiy bahs va diniy matnlarni sharhlash",
+        "B": "Tajriba va kuzatuv",
+        "C": "Amaliy mashg‘ulot",
+        "D": "Eksperiment"
+    },
+    {
+        "savol": "Yan Amos Komenskiy ta’limni qanday tashkil qilishni taklif etgan?",
+        "A": "Sinf-dars tizimi asosida",
+        "B": "Individual va tartibsiz",
+        "C": "Faqat uy sharoitida",
+        "D": "Faqat og‘zaki"
+    },
+    {
+        "savol": "Jon Lokk  ideal inson sifatida kimni ko‘radi?",
+        "A": "Axloqli va tarbiyali jentlmenni",
+        "B": "Tarbiyali va kamtarin shaxsni",
+        "C": "Odobli va qat’iyatli kishini",
+        "D": "Madaniyatli va ziyoli insonni"
+    },
+    {
+        "savol": "Konstantin Ushinskiy o‘qituvchidan nimani talab qiladi?",
+        "A": "Shaxsiy namuna va tarbiyaviy ta’sir ko‘rsatishni",
+        "B": "Insoniylik sifatlariga ega bo‘lishni",
+        "C": "Shaxsiy fazilarlarini pedagogik jarayonda namoyon qilishni",
+        "D": "O‘quvchilarga do‘stona munosabatda bo‘lishni"
+    },
+    {
+        "savol": "Ma’rifatparvarlik davrining asosiy maqsadi nimadan iborat edi?",
+        "A": "Aql, ilm va erkin fikrni rivojlantirish",
+        "B": "Dinni mustahkamlash",
+        "C": "Harbiy kuchni oshirish",
+        "D": "Texnika ishlab chiqarish"
+    },
+    {
+        "savol": "Yevropa pedagogikasining umumiy rivojlanish tendensiyasi nimada?",
+        "A": "Shaxsga yo‘naltirilgan va ilmiylashgan ta’limga o‘tgan",
+        "B": "Faqat diniy yo‘nalishda qolgan",
+        "C": "Faqat texnik bo‘lgan",
+        "D": "Ta’lim ahamiyati kamaygan"
+    },
+    {
+        "savol": "Yan Amos Komenskiyning “Buyuk didaktika” asarida ta’lim jarayonining tabiiylik tamoyili nimani anglatadi?",
+        "A": "Ta’lim insonning tabiiy rivojlanish qonuniyatlariga mos tashkil etilish",
+        "B": "Ta’lim faqat nazariy bilimlarga asoslanishi",
+        "C": "O‘qitish faqat qat’iy tartib asosida olib borilishi",
+        "D": "Bilimlarni yodlash orqali o‘zlashtirish"
+    },
+    {
+        "savol": "“Buyuk didaktika”da Yan Amos Komenskiy tomonidan ilgari surilgan sinf-dars tizimining asosiy xususiyati nima?",
+        "A": "O‘quvchilarni yosh va bilim darajasiga qarab guruhlarga ajratish",
+        "B": "Har bir o‘quvchini alohida o‘qitish",
+        "C": "Faqat iqtidorli bolalarni o‘qitish",
+        "D": "Darslarni tartibsiz tashkil etish"
+    },
+    {
+        "savol": "Yan Amos Komenskiy ta’limning ko‘rgazmalilik tamoyilini qanday izohlaydi?",
+        "A": "Bilimlarni sezgi organlari orqali qabul qilishni ta’minlash",
+        "B": "Faqat og‘zaki tushuntirishga asoslanish",
+        "C": "Kitob orqali mustaqil o‘rganish",
+        "D": "Yodlashga urg‘u berish,o‘qituvchiga so‘zsiz ishonch bildirish"
+    },
+    {
+        "savol": "“Buyuk didaktika” asarida ta’limning izchillik va tizimlilik tamoyili nimani bildiradi?",
+        "A": "Bilimlarni ketma-ketlik va mantiqiy bog‘liqlik asosida berish",
+        "B": "Darslarni mustaqil ravishda tanlash",
+        "C": "Faqat amaliy mashg‘ulotlarga e’tibor berish",
+        "D": "O‘quvchilarni erkin qo‘yish,erkin izlanishga undash"
+    },
+    {
+        "savol": "O’z Respublikasisining “Umumiy o’rta ta’lim to’g’risida”gi Nizomi qachon qabul qilingan.",
+        "A": "2017 yil 15 mart",
+        "B": "1998 yil 17 may",
+        "C": "2017 yil 5 yanvar",
+        "D": "1998 yil 3 sentyabr"
+    },
+    {
+        "savol": "“Ta'lim menejmenti” atamasi qanday ma'noni anglatadi?",
+        "A": "Ta'lim muassasasini boshqarish nazariyasi bilan boyitilgan boshqaruv tushunchasi",
+        "B": "Ta'lim muassasasini boshqarish nazariyasi bilan boyitilgan taxlil qilish tushunchasi",
+        "C": "Ta'lim muassasasini boshqarish nazariyasi bilan taminlangan boshqaruv tushunchasi",
+        "D": "Ta'lim muassasasini boshqarish nazariyasi bilan boyitilgan nazorat tushunchasi"
+    },
+    {
+        "savol": "Amaldagi “Umumiy o’rta ta’lim muassasasi(maktabi)ning namunaviy Ustavi qachon qabul qilingan?",
+        "A": "2023 yil 23 avgust",
+        "B": "2024 yil 5 yanvar",
+        "C": "2022 yil 3 sentyabr",
+        "D": "2021 yil 13 may"
+    },
+    {
+        "savol": "Maktabgacha, umumiy o‘rta, o‘rta maxsus, professional va maktabdan tashqari ta’lim tashkilotlari pedagog kadrlarini attestatsiyadan o‘tkazish tartibi to‘g‘risidagi Nizom qachon qabul qilingan.",
+        "A": "Vazirlar Mahkamasining 2021 yil 17 sentyabrdagi 572-son qarori",
+        "B": "Vazirlar Mahkamasining 2020 yil 17 sentyabrdagi 575-son qarori",
+        "C": "Vazirlar Mahkamasining 2022 yil 17 sentyabrdagi 572-son qarori",
+        "D": "Vazirlar Mahkamasining 2019 yil 17 sentyabrdagi 575-son qarori"
+    },
+    {
+        "savol": "Maktabgacha, umumiy o‘rta, o‘rta maxsus, professional va maktabdan tashqari ta’lim tashkilotlari pedagog kadrlarini attestatsiyadan o‘tkazish tartibi to‘g‘risidagi Nizom nechta bob va banddan iborat.",
+        "A": "5 bob 62 banddan iborat",
+        "B": "6 bob 68 banddan iborat",
+        "C": "8 bob 62 banddan iborat",
+        "D": "7 bob 68 banddan iborat"
+    },
+    {
+        "savol": "Pedagog kadrlar attestatsiyasining asosiy prinsiplari",
+        "A": "Majburiylik,davriylik,oshkoralik,kengashib ish ko’rish,xolislik",
+        "B": "Majburiylik,davriylik,oshkoralik,kengashib ish ko’rish,avtaritarlik",
+        "C": "Majburiylik,davriylik,oshkoralik,kengashib ish ko’rish,qattiqqo’llik",
+        "D": "Majburiylik,davriylik,oshkoralik,kengashib ish ko’rish,davomiylik"
+    },
+    {
+        "savol": "“Maktabgacha va maktab ta’limi tashkilotlari xodimlarini uzluksiz kasbiy rivojlantirish tizimini takomillashtirish bo’yicha qo’shimcha chora tadbirlar to’g’risida”gi PQ-231 Qarori qachon qabul qilingan.",
+        "A": "2024 yil 21 iyun",
+        "B": "2021 yil 22 iyun",
+        "C": "2022 yil 21 iyun",
+        "D": "2023 yil 22 iyun"
+    },
+    {
+        "savol": "Maktabda fan o‘qituvchilari bilan fikr almashish, kichik pedagogik maslahat o‘tkazish kimning vazifasi.",
+        "A": "Sinf rahbarining",
+        "B": "Metodik kengash kotibining",
+        "C": "Pedagogik kengash kotibining",
+        "D": "Ilmiy-uslubiy ishlar bo’yicha masulning"
+    },
+    {
+        "savol": "Navbatdan tashqar o’tkazilgan pedagogik kengashda kengash a’zolarining kamida nechi qismi ishtirok etishi lozim.",
+        "A": "3/1",
+        "B": "2026-04-02 00:00:00",
+        "C": "2026-03-02 00:00:00",
+        "D": "2026-04-01 00:00:00"
+    },
+    {
+        "savol": "Pedagogik kengash yig’ilishida ovoz berish qanday shaklda o’tkaziladi?",
+        "A": "Ochiq ovoz berish usulidan",
+        "B": "Yopiq ovoz berish usulidan",
+        "C": "Aralash ovoz berish usulidan",
+        "D": "Og’zaki savol javob usulidan"
+    },
+    {
+        "savol": "…ta’lim muassasasida ta’lim jarayonining sifatini ta’minlash, o‘qituvchilarning g‘oyaviy-nazariy yetukligi, pedagogik va metodik mahoratlarini takomillashtirishga nazariy-metodik jihatdan rahbarlik qiluvchi organ",
+        "A": "Metodik kengash",
+        "B": "Pedagogik kengash",
+        "C": "Metodika birlashmalar",
+        "D": "Yoshlar ittifoqi"
+    },
+    {
+        "savol": "Pedagogik kengash kotibi o’z tarkibidan nechi yil muddatga   saylanadi.",
+        "A": "1yil",
+        "B": "3yil",
+        "C": "5yil",
+        "D": "7yil"
+    },
+    {
+        "savol": "…. - ta’lim muassasasi faoliyatini  rivojlantirish yo’nalishlarining  istiqbol rejasini belgilovchi organ.",
+        "A": "Pedagogik kengash",
+        "B": "Metodik kengash",
+        "C": "Metodik birlashmalar",
+        "D": "Yoshlar ittifoqi"
+    },
+    {
+        "savol": "Fan oyligi, haftaligi, fakultativ, to‘garak, fan olimpiadalarining 1-bosqichi, ko‘rik-tanlovlarni o‘tkazish, ularning samarasini nazorat qiluvchi kengash.",
+        "A": "Metodik kengash",
+        "B": "Pedagogik kengash",
+        "C": "Metodik birlashmalar",
+        "D": "Yoshlar ittifoqi"
+    },
+    {
+        "savol": "Ta’lim muassasalarining faoliyatini yo’lga qo’yish, boshqarish, nazorat qilish hamda istiqbollarini belgilash masalalarini o’rganadi.",
+        "A": "Ta’lim menejmenti",
+        "B": "Ta’limni tashxislash",
+        "C": "Ta’limni maqsadi",
+        "D": "Ta’limni mazmuni"
+    },
+    {
+        "savol": "Ta’lim muassasasi Ustavi",
+        "A": "Ta’lim muassasasiga rahbarlik mohiyatini yorituvchi hamda uning faoiyatini boshqarish tizimini aniqlovchi hujjat",
+        "B": "O’qituvchilarning ijodiy imkoniyatlarini rivojlantirish,kasbiy bilimlarini takomillashtirish asosida ta’lim-tarbiya sifatini oshirishni aniqlovchi hujjat",
+        "C": "O'quvchilarning o'z-o'zini boshqarish, jamoat tashkilotlari va mahalla, ota-onalar bilan aloqani ta'minlash, darsdan tashqari tadbirlarni rejalashtirish va amalga oshirishni aniqlovchi hujjat",
+        "D": "Ta’lim muassasasiga rahbarlik mohiyatini yorituvchi hamda uning faoiyatini boshqarish, ta’lim-tarbiya sifatini aniqlovchi hujjat"
+    },
+    {
+        "savol": "Mahalliy davlat hokimiyati organlarining ta’lim sohasidagi vakolatlari nechanchi moddada keltirilgan.",
+        "A": "27-modda",
+        "B": "25-modda",
+        "C": "26-modda",
+        "D": "28-modda"
+    },
+    {
+        "savol": "Ta’lim menejmentida “monitoring” tushunchasi nimani anglatadi?",
+        "A": "Doimiy kuzatish va tahlil qilish",
+        "B": "Reja tuzish",
+        "C": "O‘qituvchini nazorat qilish",
+        "D": "Faqat yakuniy baholash"
+    },
+    {
+        "savol": "Jadid ma’rifatparvarlarining ta’lim sohasidagi islohotlari mohiyatini to‘g‘ri aks ettirgan javobni toping",
+        "A": "Ta’limni dunyoviylashtirish, yangi usul maktablarini joriy etish va amaliy bilimlarga ustuvor ahamiyat berish",
+        "B": "An’anaviy madrasalarda faqat diniy fanlarni chuqurlashtirish orqali jamiyatni rivojlantirish",
+        "C": "Faqat chet tillarini o‘rgatish orqali jahon sivilizatsiyasiga qo‘shilish",
+        "D": "Ta’limni to‘liq davlat nazoratiga o‘tkazib, yagona dastur asosida olib borish"
+    },
+    {
+        "savol": "Ta’lim sifatini baholashda qaysi yondashuv eng samarali hisoblanadi?",
+        "A": "Kompleks yondashuv",
+        "B": "Faqat og’zaki nazorat",
+        "C": "Faqat test natijalari",
+        "D": "Faqat yozma"
+    },
+    {
+        "savol": "Quyidagilardan qaysi biri ta’lim sifati indikatoriga misol bo‘la oladi?",
+        "A": "O‘zlashtirish darajasi",
+        "B": "Tarbiyalanganlik darajasi",
+        "C": "O‘qituvchi yoshi",
+        "D": "Dars davomiyligi"
+    },
+    {
+        "savol": "Ta’lim sifati menejmentining asosiy tamoyillaridan biri qaysi?",
+        "A": "Uzluksiz takomillashtirish",
+        "B": "Tasodifiy boshqaruv",
+        "C": "Bir martalik nazorat",
+        "D": "Faqat tashqi nazorat"
+    },
+    {
+        "savol": "1914 – 1915 yillardagi “Sadoyi Turkiston”, “Sadoyi Farg’ona” gazetalari bilan hamkorlik qilgan jadid – ma’rifat parvarini ko‘rsating",
+        "A": "Abdulhamid Cho‘lpon",
+        "B": "Abdulla Avloniy",
+        "C": "Abdulla Qodiriy",
+        "D": "Abdurauf Fitrat"
+    },
+    {
+        "savol": "“Shaytonning Tangriga isyoni” asarining muallifi kim?",
+        "A": "Abdurauf Fitrat",
+        "B": "Maxmudxo‘ja Behbudiy",
+        "C": "Munavvarqori Abdurashidxonov",
+        "D": "Abdulla Avloniy"
+    },
+    {
+        "savol": "“Hurriyat” gazetasida 1917-1918 yillarda muharrirlik qilgan jadid – ma’rifatparvar kim?",
+        "A": "Abdurauf Fitrat",
+        "B": "Abdulla Avloniy",
+        "C": "Maxmudxo‘ja Behbudiy",
+        "D": "Abdulla Qodiriy"
+    },
+    {
+        "savol": "Talabalik yillarida “Mijmar” tahallusi bilan ijod qilgan adib?",
+        "A": "A.Fitrat",
+        "B": "A.Qodiriy",
+        "C": "M.Behbudiy",
+        "D": "A.Cho‘lpon"
+    },
+    {
+        "savol": "1913-yilda bosib chiqarilgan “Turkiy Guliston yoxud axloq” asari muallifi kim?",
+        "A": "Abdulla Avloniy",
+        "B": "Abdurauf Fitrat",
+        "C": "Abdulla Qodiriy",
+        "D": "Abdurauf Fitrat"
+    },
+    {
+        "savol": "“Ibrat” – qaysi adib taxallusi?",
+        "A": "Isxoqxon To‘ra",
+        "B": "G’ulom Zafariy",
+        "C": "Abdulla Avloniy",
+        "D": "Sadriddin Ayniy"
+    },
+    {
+        "savol": "“Tarbiya zamoni”, “Badan tarbiyasi”, “Fikr tarbiyasi”, “Axloq tarbiyasi” kabi bola tarbiyasini nisbiy ravishda 4 bo‘limga bo‘lgan jadid – ma’rifatparvar?",
+        "A": "Abdulla Avloniy",
+        "B": "Abdurauf Fitrat",
+        "C": "Maxmudxo‘ja Behbudiy",
+        "D": "Abdulla Qodiriy"
+    },
+    {
+        "savol": "1926 yilda “O‘zbekiston xalq shoiri” faxriy unvoniga birinchi marta sazovor bo‘lgan adib?",
+        "A": "Muhammadsharif So‘fizoda",
+        "B": "G’ulom Zafariy",
+        "C": "Isxoqxon To‘ra Ibrat",
+        "D": "Sadriddin Ayniy"
+    },
+    {
+        "savol": "1909 yilda Abdulla Avloniy tomonidan tashkil etilgan uyushma nomini ko‘rsating",
+        "A": "“Jamiyati hayriya”",
+        "B": "“Sadoyi Turkiston”",
+        "C": "“Jamoati tarbiya”",
+        "D": "“Oyina”"
+    },
+    {
+        "savol": "1918 yilning 12 mayida Toshkentning “Eski shahar” qismida musulmon aholi uchun ochilgan o‘quv dargohi nomini ko‘rsating",
+        "A": "“Xalq dorilfununi”",
+        "B": "“Usuli maddiya”",
+        "C": "“Jamoati tarbiya”",
+        "D": "“Usuli savtiya”"
+    },
+    {
+        "savol": "Hozirgi Mirzo Ulug’bek nomidagi O‘zbekiston Milliy universiteti qachon tashkil qilingan?",
+        "A": "1918 yilda",
+        "B": "1925 yilda",
+        "C": "1921 yilda",
+        "D": "1922 yilda"
+    },
+    {
+        "savol": "1943 yilda tashkil etilgan “Fanlar Akademiyasi” birinchi prezidenti etib saylangan olim kim?",
+        "A": "Qori Niyoziy",
+        "B": "G’ulom Zafariy",
+        "C": "Habib Abdullayev",
+        "D": "Siddiq Rajabov"
+    },
+    {
+        "savol": "Quyidagi fikrlardan qaysi biri jadid ma’rifatparvarlarining asosiy maqsad va g‘oyalariga eng yaqin keladi?",
+        "A": "Milliy an’analarni saqlagan holda, zamonaviy ilm-fan yutuqlarini ta’lim tizimiga joriy etish",
+        "B": "Faqat G‘arb madaniyatini to‘liq qabul qilib, milliy qadriyatlardan voz kechish",
+        "C": "Jamiyatni rivojlantirishda faqat siyosiy islohotlarga tayanish",
+        "D": "Ta’lim tizimini o‘zgartishsiz qoldirib, iqtisodiy sohani rivojlantirishga e’tibor qaratish"
+    },
+    {
+        "savol": "Hoji Muinning 1922-1923 yillarda muharrirlik qilgan gazeta nomi?",
+        "A": "“Mehnatkashlar tovushi”",
+        "B": "“Qaldirg’och”",
+        "C": "“Mushtum”",
+        "D": "“Zarafshon”"
+    },
+    {
+        "savol": "“Padarkush” dramasiga yaqin bo‘lgan asarni ko‘rsating",
+        "A": "“Ulug’bek xazinasi”",
+        "B": "“Boburnoma”",
+        "C": "“Zafarnoma”",
+        "D": "“Yulduzli tunlar”"
+    },
+    {
+        "savol": "“Abulfayzxon”, “Oila”, “Sayxa” asarlari muallifi kim?",
+        "A": "Abdurauf Fitrat",
+        "B": "Abdulla Avloniy",
+        "C": "Maxmudxo‘ja Behbudiy",
+        "D": "Abdulla Qodiriy"
+    },
+    {
+        "savol": "Birinchi o‘zbek dramasini ko‘rsating",
+        "A": "“Padarkush”",
+        "B": "“Abulfayzxon”",
+        "C": "“Boy ila xizmatchi”",
+        "D": "“Qutlug’ qon”"
+    },
+    {
+        "savol": "Ey, tog‘lari ko‘klarga salom bergan zo‘r o‘lka, Nega sening boshing uzra quyuq bulut ko‘lanka? – sheri muallifini ko‘rsating",
+        "A": "Abdulhamid Cho‘lpon",
+        "B": "Abdurauf Fitrat",
+        "C": "Abdulla Avloniy",
+        "D": "Abdulla Qodiriy"
+    },
+    {
+        "savol": "Quyida asarlar va mualliflar to‘g’ri ko‘rsatilgan qatorni toping. “Uloqda”, “Ikkinchi muallim”, “Hind sayyohi qissasi”, “Kecha va kunduz”",
+        "A": "A. Qodiriy, A.Avloniy, A. Fitrat, A. Cho‘lpon",
+        "B": "Qodiriy, A.Fitrat, A. Avloniy, A. Cho‘lpon",
+        "C": "B) A. Qahhor, A.Fitrat, A. Avloniy, A. Cho‘lpon",
+        "D": "C) A. Qahhor, A. Cho‘lpon ,A.Fitrat, A. Avloniy."
+    },
+    {
+        "savol": "Ta’lim muassasasida o‘quv-tarbiya jarayoni, kundalik faoliyatga rahbarlik bevosita kim tomonidan olib boriladi.",
+        "A": "Ta’lim muassasasi direktori tomonidan",
+        "B": "O‘quv-tarbiya ishlari bo‘yicha direktor o‘rinbosari tomonidan",
+        "C": "Ma’naviy-ma’rifiy ishlar bo‘yicha direktor o‘rinbosari tomonidan",
+        "D": "Sinf rahbari tomonidan"
+    },
+    {
+        "savol": "O’qituvchining perseptiv qobiliyat nima?",
+        "A": "O‘quvchilar yuz ifodasi va ko‘ziga qarab ichki olamiga nazar tashlay olish qobiliyati.",
+        "B": "Tarbiya usullarini to‘g‘ri tanlay olish.",
+        "C": "Muloqot o‘rnata olish.",
+        "D": "Sinf faollarini to‘g‘ri tanlay olish."
+    },
+    {
+        "savol": "Jamoani boshqarishning quyidagi tavsifi qaysi uslubga mansub:\n«Muammolarni hal qilishda jamoa fikriga tayanadi. Har qanday vaziyat yechimini ko‘pchilik hal etadi»?",
+        "A": "Demokratik uslub.",
+        "B": "Liberal uslub.",
+        "C": "Avtoritar uslub.",
+        "D": "To‘g‘ri javob yo‘q."
+    },
+    {
+        "savol": "Quyidagi dunyoqarashga ega rahbar jamoani qaysi uslubda boshqaradi: «Men jamoani boshqaraman. Demak muammolarni ham yolg‘iz o‘zim hal qilaman. Chunki, Mensiz jamoa tanazzulga yuz tutadi»?",
+        "A": "Avtoritar uslub.",
+        "B": "Demokratik uslub.",
+        "C": "Liberal uslub.",
+        "D": "To‘g‘ri javob yo‘q."
+    },
+    {
+        "savol": "O‘qituvchining o‘z fikrini aniq, tushunarli, ta’sirchan va mantiqiy ifodalash, nutq orqali o‘quvchilarga pedagogik ta’sir ko‘rsatish qobiliyati?",
+        "A": "Nutq qobiliyati",
+        "B": "Perseptiv qobiliyat",
+        "C": "Tashkilotchilik qobiliyati",
+        "D": "Gnostik qobiliyat"
+    },
+    {
+        "savol": "Ustozlar haqidagi quyidagi misra kimning qalamiga mansub:\nHaq yo‘linda kim senga bir harf o‘qitmish ranj ila,\nAylamak oson emas haqqin ado ming ganj ila.",
+        "A": "Alisher Navoiy.",
+        "B": "Forobiy.",
+        "C": "Beruniy.",
+        "D": "Abdulla Avloniy."
+    },
+    {
+        "savol": "Quyidagi fikr qaysi Sharq mutafakkirining qalamiga mansub:\nHech bir gap qolmadi mavhum bo‘lmagan,\nJuda oz sir qoldi ma‘lum bo‘lmagan.\nBilimim haqida chuqur o‘ylasam,\nBildimki, hech narsa ma‘lum bo‘lmagan.",
+        "A": "Ibn Sino.",
+        "B": "Forobiy.",
+        "C": "Alisher Navoiy.",
+        "D": "Abdulla Avloniy."
+    },
+    {
+        "savol": "Mimika nima?",
+        "A": "Yuz ifodasini o‘qish.",
+        "B": "Harakatlar komleksi.",
+        "C": "Fikrlarni so‘zsiz, yuz muskullari orqali bayon etish san‘ati.",
+        "D": "Hamma javoblar to‘g‘ri."
+    },
+    {
+        "savol": "Pantomimika nima?",
+        "A": "Fikrlarni so‘zsiz gavda va qo‘l harakatlari orqali ifodalash.",
+        "B": "Fikrni so‘zsiz ifodalash.",
+        "C": "Fikrni erkin bayon qilish.",
+        "D": "Fikrlarni faqat oyoq harakatlari orqali ifodalash."
+    },
+    {
+        "savol": "Pedagogik texnikaga qaysi javobda to‘g‘ri ta‘rif keltirilgan?",
+        "A": "Ta‘lim-tarbiya jarayoni vosita va usullari.",
+        "B": "Ta‘lim jarayonida qo‘llaniladigan texnik vositalar.",
+        "C": "O‘qituvchiga o‘quv faoliyatida ham, o‘qishdan tashqari faoliyatda ham\nzarur bo‘lgan umumiy redagogik malakalar majmuidan iborat.",
+        "D": "To‘g‘ri javob yo‘q."
+    },
+    {
+        "savol": "Nutq qanday shakllarda ifodalanadi?",
+        "A": "Og‘zaki va yozma.",
+        "B": "So‘zlar orqali.",
+        "C": "Tovushlar orqali.",
+        "D": "Yozuvlar orqali."
+    },
+    {
+        "savol": "O‘qituvchi professiogrammasi qaysi xususiyatlarni o‘z ichiga oladi?",
+        "A": "O‘qituvchi shaxsining xususiyatlari va ruhiy-pedagogik tayyorgarlikka\nqo‘yiladigan talablar.",
+        "B": "Maxsus tayyorgarliknig hajmi va tarkibi.",
+        "C": "Ixtisosga oid metodik tayyorgarlikning mazmuni.",
+        "D": "Hamma javoblar to‘g‘ri."
+    },
+    {
+        "savol": "B. Bloom taksonomiyasi nimani ifodalaydi?",
+        "A": "Ta’lim maqsadlarini darajalarga ajratish tizimi",
+        "B": "O‘quvchilarni guruhlarga bo‘lish tizimi",
+        "C": "Dars jadvalini tuzish usuli",
+        "D": "Tarbiyaviy jarayonni tizimlashtirish"
+    },
+    {
+        "savol": "«O‘tkir o‘q» o‘xshatmasi jamoaga rahbarlik qilishning qaysi uslubiga tegishli?",
+        "A": "Avtoritar.",
+        "B": "Demokratik.",
+        "C": "Liberal.",
+        "D": "To‘g‘ri javob yo‘q."
+    },
+    {
+        "savol": "P. Torrens fikricha kreativlikning asosi nima?",
+        "A": "Muammoga sezgirlik va original yechimlar ishlab chiqish qobiliyatining mavjudligi",
+        "B": "Axborotni tez o‘zlashtirish va xotirada saqlash qobiliyatining rivojlanganligi",
+        "C": "Faoliyatni tartibga solish va intizomni saqlashga yo‘naltirilgan yondashuv",
+        "D": "Bilimlarni takrorlash va ularni amaliyotda qo‘llash ko‘nikmalarining shakllanganligi"
+    },
+    {
+        "savol": "Kreativlikka xos asosiy sifat qaysi?",
+        "A": "Moslashuvchanlik va noan’anaviy fikrlashga moyillikning namoyon bo‘lishi",
+        "B": "Faoliyatda passivlik va tashabbuskorlikning yetarli darajada rivojlanmaganligi",
+        "C": "Sust faoliyat yuritish va tashqi boshqaruvga to‘liq bog‘liqlikning mavjudligi",
+        "D": "Takroriy harakatlar orqali bilimlarni mustahkamlashga asoslangan yondashuv"
+    },
+    {
+        "savol": "Kreativlik xususiyatlari qaysi yoshda namoyon bo‘ladi?",
+        "A": "Erta bolalik davridan boshlab tabiiy ravishda shakllanib boradi",
+        "B": "Faqat katta yosh davrida faoliyat jarayonida shakllanadi",
+        "C": "Asosan maktab ta’limi jarayonida rivojlanadi",
+        "D": "Faqat o‘smirlik davrida ijtimoiy omillar ta’sirida yuzaga keladi"
+    },
+    {
+        "savol": "Kreativlikni rivojlantirishga to‘sqinlik qiluvchi omil qaysi?",
+        "A": "Qattiq tanqid va qo‘rquvga asoslangan psixologik muhitning ustuvorligi",
+        "B": "Rag‘batlantirish va qo‘llab-quvvatlashga asoslangan pedagogik yondashuvning mavjudligi",
+        "C": "Erkin fikrlash va mustaqil faoliyatni qo‘llab-quvvatlovchi muhitning shakllanganligi",
+        "D": "O‘quvchilarda qiziqish va ichki motivatsiyani rivojlantirishga qaratilgan faoliyatning mavjudligi"
+    },
+    {
+        "savol": "P. Torrensga ko‘ra kreativ shaxs belgisi nima?",
+        "A": "Tezkor fikrlash, moslashuvchanlik va originallikning uyg‘un namoyon bo‘lishi",
+        "B": "Nazariy bilimlar hajmining kengligi va ularni amaliyotda qo‘llash darajasining yuqoriligi",
+        "C": "Faoliyatni rejalashtirish va natijalarni boshqarish ko‘nikmalarining rivojlanganligi",
+        "D": "Intizom va tartibga asoslangan faoliyat yuritish qobiliyatining shakllanganligi"
+    },
+    {
+        "savol": "Pedagogik kreativlik nima?",
+        "A": "Innovatsion metod va yondashuvlarni samarali qo‘llash qobiliyatining mavjudligi",
+        "B": "Ta’lim jarayonini qat’iy rejalashtirish va nazorat qilishga yo‘naltirilgan faoliyat",
+        "C": "O‘quvchilar bilimini baholash va natijalarni tahlil qilishga qaratilgan tizim",
+        "D": "O‘quv materiallarini izchil yetkazib berishga asoslangan an’anaviy yondashuv"
+    },
+    {
+        "savol": "Kreativlik darajasini aniqlash mezoni nima?",
+        "A": "Originallik va moslashuvchanlik ko‘rsatkichlari asosida baholash mezonlari mavjudligi",
+        "B": "Bilim darajasi va o‘quv natijalarini baholash mezonlarining ustuvorligi",
+        "C": "Intizom va tartibga rioya qilish ko‘rsatkichlari asosida baholash tizimi",
+        "D": "Xotira hajmi va axborotni eslab qolish darajasi asosida baholash mezonlari"
+    },
+    {
+        "savol": "……… ilm-fanga, oʻzgarishlarga va taʼlimga qadriyatli munosabatni namoyon qilishga asoslanadi. Tushirib qoldirilgan iborani toping",
+        "A": "Aksiologik yondashuv",
+        "B": "Refleksiv yondashuv",
+        "C": "Akmeologik yondashuv.",
+        "D": "Kreativ yondashuv"
+    },
+    {
+        "savol": "O‘quvchilarga bevosita emotsional-irodaviy ta’sir ko‘rsatish va shu asosda obro‘ qozona olish (dalillilik, chidamlilik, qat’iylik, talabchanlik, mas’uliyatni his etish) qobiliyati bu - ?",
+        "A": "Avtoritar qobiliyat",
+        "B": "Perseptiv qobiliyat",
+        "C": "Didaktik qobiliyat",
+        "D": "Kommunikativ qobiliyat"
+    },
+    {
+        "savol": "Akmeologiya (akme) tushunchasi qanday maʼnoni anglatadi?",
+        "A": "Eng yuqori cho‘qqi, kamolot darajasi",
+        "B": "Turg’unlik davri",
+        "C": "o‘z qadriyatlariga sodiqlik",
+        "D": "boshlang‘ich darajaga egalik"
+    },
+    {
+        "savol": "Avtobiografik xarakterga ega hujjatlar to'plami, individual papka",
+        "A": "Portfolio",
+        "B": "Assesment",
+        "C": "Sillabus",
+        "D": "Test"
+    },
+    {
+        "savol": "Quyidagilardan qaysi biri tashkilotchilik qobiliyatiga xos emas?",
+        "A": "O‘quv materialini tushunarli bayon etish",
+        "B": "O‘quvchilar jamoasini uyushtirish",
+        "C": "Jamoani jipslashtirish",
+        "D": "Muammoli vazifalarni hal etishda ruhlantirish"
+    },
+    {
+        "savol": "Biror bir ish yoki faoliyatni yuksak darajada, hech bir qiyinchiliksiz, oʻta mohirlik bilan bajarish qanday nomlanadi?",
+        "A": "mahorat",
+        "B": "malaka",
+        "C": "bilim",
+        "D": "koʻnikma"
+    },
+    {
+        "savol": "Ikki qarama-qarshi, o'zaro musobaqalashayotgan komanda (guruh) ishtirokchilarning oldindan tayyorlangan chiqishlariga asoslangan rasmiy muhokamasi nima deb ataladi?",
+        "A": "Debatlar",
+        "B": "Dialog",
+        "C": "Poliolog",
+        "D": "Monolog"
+    },
+    {
+        "savol": "Kreativ sifatlarni rivojlantirishning 1-yo'li,",
+        "A": "Kreativ fikrlash ko'nikmasini shakllantirish",
+        "B": "Kreativ faoliyat jarayonlarni tashkil etish",
+        "C": "Kreativ ishlanmalardan foydalanish",
+        "D": "Amaliy kreativ harakat ko'nikmalarini rivojlantirish"
+    },
+    {
+        "savol": "Kreativ sifatlarni rivojlantirishning 2-yo'li,",
+        "A": "Kreativ faoliyat jarayonlarni tashkil etish",
+        "B": "Kreativ ishlanmalardan foydalanish",
+        "C": "Kreativ fikrlash ko'nikmasini shakllantirish",
+        "D": "Amaliy kreativ harakat ko'nikmalarini rivojlantirish"
+    },
+    {
+        "savol": "Kreativ sifatlarni rivojlantirishning 3-yo'li,",
+        "A": "Amaliy kreativ harakat ko'nikmalarini rivojlantirish",
+        "B": "Kreativ fikrlash ko'nikmasini shakllantirish",
+        "C": "Kreativ ishlanmalardan foydalanish",
+        "D": "Kreativ faoliyat jarayonlarni tashkil etish"
+    },
+    {
+        "savol": "Kreativ sifatlarni rivojlantirishning 4-yo'li,",
+        "A": "Kreativ mahsulot (ishlanma)lardan foydalanish",
+        "B": "Kreativ fikrlash ko'nikmasini shakllantirish",
+        "C": "Kreativ faoliyat jarayonlarni tashkil etish",
+        "D": "Amaliy kreativ harakat ko'nikmalarini rivojlantirish"
+    },
+    {
+        "savol": "“Kreativlik” va \"ijodkorlik\" tushunchalari",
+        "A": "Bir-biriga sinonim",
+        "B": "Bir-biriga omonim",
+        "C": "Bir-biriga antonim",
+        "D": "Turli holatlarni ifodalaydi"
+    },
+    {
+        "savol": "Kreativlikning lugʻaviy maʼnosi toʻgʻri koʻrsatilgan javobni toping?",
+        "A": "(lot., ing. «create » – yaratish, «creative» –yaratuvchi, ijodkor)",
+        "B": "(fransuzcha «create » – isteʼdod, «creative» – yaratuvchi)",
+        "C": "(nemischa «create » – qobiliyat, «creative» – ijodkor)",
+        "D": "(yunoncha «create » – ixtiro, «creative» – yaratuvchi)"
+    },
+    {
+        "savol": "Pedagogik odob; pedagogik bilimdonlik; pedagogik qobiliyat; pedagogik muloqot madaniyati; kommunikativ ta'sir ko'rsatish qobiliyati va b. nimaning tarkibiy qismlari",
+        "A": "Pedagogik mahoratning",
+        "B": "Pedagogik tajribaning",
+        "C": "Pedagogik malakaning",
+        "D": "Kasbiy kompetentlikning"
+    },
+    {
+        "savol": "Pedagogning ma'naviy-axloqiy qiyofasi bilan tashqi ko'rinishi o'rtasidagi o'zaro uyg'unlik, mutanosiblik bu -",
+        "A": "Pedagogning imij",
+        "B": "Pedagogning obro'",
+        "C": "Pedagogning nazokat",
+        "D": "Pedagogning qobiliyat"
+    },
+    {
+        "savol": "Pedagogik kompetentlik tushunchasi nimani anglatadi?",
+        "A": "Bilim, ko‘nikma va malakalarni kasbiy faoliyatda qo’llay olish qobiliyati",
+        "B": "Shaxsning faqat nazariy bilimlar majmui",
+        "C": "Kasbiy faoliyatga oid alohida malakalar yig‘indisi",
+        "D": "Tajribaga asoslangan amaliy faoliyat ko‘nikmalar"
+    },
+    {
+        "savol": "Kompetentlilik va kompetensiya o‘rtasidagi asosiy farq nimada?",
+        "A": "Kompetentlilik shaxsning sifat darajasi, kompetensiya esa faoliyat doirasini ifodalaydi",
+        "B": "Kompetensiya shaxsiy sifatlarni, kompetentlilik esa bilimni bildiradi",
+        "C": "Kompetentlilik faqat nazariy, kompetensiya esa amaliy tushunchadir",
+        "D": "Ular mazmunan bir xil tushunchalar hisoblanadi"
+    },
+    {
+        "savol": "Kompetentlik tarkibiga qaysi komponentlar kiradi?",
+        "A": "Motivatsiya, qadriyatlar, bilim va shaxsiy sifatlar",
+        "B": "Bilim va ko‘nikmalarning alohida yig‘indisi",
+        "C": "Tajriba va amaliy faoliyat natijalari",
+        "D": "Faqat nazariy tayyorgarlik darajasi"
+    },
+    {
+        "savol": "Oʻquvchiga “pedagogik ta’sir koʻrsatish” deganda tushuniladigan gʻoyani belgilang?",
+        "A": "Tarbiyalanuvchiga ongli intizom va mustaqil fikr yuritish koʻnikmalarini hosil qilish, unga muntazam va tizimli ta’sir koʻrsatish",
+        "B": "Tarbiyaviy va amaliy faoliyatni doimiy nazorat qilish, oʻquvchilar tafakkurini shakllantirish",
+        "C": "Ta’lim-tarbiya jarayonida\toʻqituvchining tarbiyalanuvchisiga nisbatan shaxsiy munosabatlarida namoyon boʻladigan faoliyat",
+        "D": "O‘qituvchining ta’lim-tarbiya jarayonini amalga oshirish imkoni"
+    },
+    {
+        "savol": "“Ustoz muallimsiz qolganda zamon, nodonlikdan qora boʻlarda jahon.” baytining muallifi kim?",
+        "A": "Alisher Navoiy",
+        "B": "Abu Nasr Forobiy",
+        "C": "Abu Ali ibn Sino",
+        "D": "Abdurahmon Jomiy"
+    },
+    {
+        "savol": "O‘qituvchining qanday nutqi o‘quvchilarni zeriktiradi?",
+        "A": "Uzoq davom etadigan monolog.",
+        "B": "Savol-javoblar.",
+        "C": "Munozarali va muammoli.",
+        "D": "To‘g‘ri javob yo‘q."
+    },
+    {
+        "savol": "O‘quv materialini o‘quvchilarga tushunarli bayon etish, ularda mustaqil ravishda faol fikrlashga qiziqish uyg‘otish qobiliyati bu - ?",
+        "A": "Didaktik qobiliyat",
+        "B": "Perseptiv qobiliyat",
+        "C": "Kommunikativ qobiliyat",
+        "D": "Tashkiliy qobiliyat"
+    },
+    {
+        "savol": "Akademik qobiliyat turi nima?",
+        "A": "Fan sohasiga doir bilimlarni chuqur o‘zlashtirish.",
+        "B": "Muloqot madaniyati.",
+        "C": "Ta‘lim bera olish qobiliyati.",
+        "D": "Tarbiyachilik mahorati."
+    },
+    {
+        "savol": "Quyidagilardan qaysi biri o‘qituvchi faoliyatining asosiy yo‘nalishlariga kirmaydi?",
+        "A": "Jazolash",
+        "B": "Ta’lim berish",
+        "C": "Tarbiya berish",
+        "D": "Baholash"
+    },
+    {
+        "savol": "Hamkorlikdagi o’qishni tashkil etish usullariga qaysi biri kirmaydi?",
+        "A": "“aqliy hujum”",
+        "B": "“arra”",
+        "C": "“o’ylang, juftlikda ishlang – fikr almashing”",
+        "D": "“birgalikda o’qiymiz”"
+    },
+    {
+        "savol": "Muloqotda verbal ta’sir bu - ?",
+        "A": "so’z orqali ta’sir etish",
+        "B": "nutqsiz ta’sir etish",
+        "D": "ko’z qarashlari va hissiy ifoda"
+    },
+    {
+        "savol": "Fikrlash jarayonining mustaqilligini yuqori darajada talab etuvchi vaziyat turi?",
+        "A": "muammoli vaziyat",
+        "B": "tasvirlovchi vaziyat",
+        "C": "ko‘rsatmali vaziyat",
+        "D": "baholash uchun vaziyat"
+    },
+    {
+        "savol": "Noverbal nutqqa qaysi biri kiradi?",
+        "A": "Mimika, pontomimika va jestlar",
+        "B": "Suhbat",
+        "C": "Ma’ruza qilish",
+        "D": "Yozma nutq"
+    },
+    {
+        "savol": "Sinfda yuzaga kelgan pedagogik vaziyatning asl sababini kimdan axtarish kerak?",
+        "A": "O‘quvchidan",
+        "B": "Pedagogik Kengashdan",
+        "C": "Maktab direktoridan",
+        "D": "Ota-onadan"
+    },
+    {
+        "savol": "Bolalarning psixik holatlarini tushunish va ularga hamdardlik bildirish qobiliyatning qaysi turiga kiradi?",
+        "A": "Empatik",
+        "B": "Didaktik",
+        "C": "Perseptiv",
+        "D": "Kommunikativ"
+    },
+    {
+        "savol": "O‘qituvchining o‘z kasbiga sodiqligi nimalarda namoyon bo‘ladi.",
+        "A": "Xarakatlarida qat’iylik, talabchanlik, sabr-toqatlik, ob’ektivlik",
+        "B": "Talabalariga bo‘lgan munosabatida",
+        "C": "Darslarini qiziqarlik, mas’uliyat bilan o‘tishida",
+        "D": "Yaxshi hulq-atvorda"
+    },
+    {
+        "savol": "O‘qituvchi shaxsiga qo‘yiladigan asosiy talablardan biri.",
+        "A": "Umummilliy madaniyat va axloqning yuksak darajasi",
+        "B": "Milliy sifatlarning shakllanganligi",
+        "C": "O‘quvchilar bilan muloqotni yaxshi yo‘lga qo‘yish",
+        "D": "Xissiy barqarorlik, o‘zini boshqara olish"
+    },
+    {
+        "savol": "O‘qituvchining perseptiv qobiliyati nimada namoyon bo‘ladi?",
+        "A": "Psixologik kuzatuvchanlik",
+        "B": "Tashkilotchiligi, konstruktivligida",
+        "C": "O‘quv vositalarini yaxshi egallaganligida",
+        "D": "Zamonaviy dunyoqarashda"
+    },
+    {
+        "savol": "Javoblarning qaysi birida o‘qituvchining rahbar sifatida jamoani boshqarish usullari ko‘rsatilgan?",
+        "A": "Avtoritar, demokratik, liberal",
+        "B": "Do‘stlik, o‘zaro hurmat, salbiy munosabat",
+        "C": "Ma’lumot olish, suhbat o‘tkazish",
+        "D": "O‘zaro hamkorlik asosida boshqarish"
+    },
+    {
+        "savol": "Yosh o‘qituvchi o‘zining ish faoliyatida qanday psixologik muammolarga duch keladi?",
+        "A": "Moslashish (adaptatsiya) qiyinchiliklari, muloqotdagi to‘siqlar, kasbiy o‘z-o‘zini anglash inqirozi",
+        "B": "O‘quvchilarga qalbaki xushomad qilish, kasbga bo‘lgan salbiy munosabat",
+        "C": "O‘quvchilarning o‘qituvchini yaxshi qabul qilmasligi, ya’ni yoqtirmasligi",
+        "D": "Bayram tadbirlarini tashkil qilishdagi qiyinchiliklari"
+    },
+    {
+        "savol": "Pedagogik faoliyatning mazmuni qaysi javobda keltirilgan?",
+        "A": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish uchun maxsus tayyorlangan kishilarning mehnat faoliyati",
+        "B": "Inson salomatligini asrash, kasalliklarning oldini olish, ularga tashxis qo‘yish va davolash bilan shug‘ullanadigan kasb",
+        "C": "Texnik tizimlar, qurilmalar yoki inshootlarni yaratish va takomillashtirish san’atidir",
+        "D": "Yoshlarni musobaqalarga tayyorlaydigan, ularning jismoniy va ruhiy qobiliyatlarini rivojlantiradigan mutaxassis"
+    },
+    {
+        "savol": "Pedagogik texnika nima?",
+        "A": "O‘qituvchining ta’lim-tarbiya jarayonida o‘quvchilarga samarali ta’sir ko‘rsatishiga yordam beradigan ko‘nikma va malakalar yig‘indisidir",
+        "B": "O‘qituvchining ta’lim-tarbiya jarayonini amalga oshirish imkonini beradi",
+        "C": "Katta avlod tomonidan to‘plangan ijtimoiy tajriba, bilim va madaniyatni yosh avlodga tizimli ravishda yetkazish",
+        "D": "O‘qituvchining ta’lim va tarbiya jarayonini yuqori darajada, san’atkorona va samarali tashkil etishi"
+    },
+    {
+        "savol": "Pedagogik texnikaning tarkibiy qismlari keltirilgan javobni belgilang.",
+        "A": "O‘qituvchining o‘z nutqini boshqara olish qobiliyati bilan bog‘liq ko‘nikmalar, savodli va ifodali gapirishi, bilimi va fikrini tushunarli yetkaza olishi.",
+        "B": "Turli rollarda bo‘lish faoliyati, fikr almashishi, birga qayg‘urish, xayol surish;",
+        "C": "Hamfikrlik, kelishuvchanlik, tashabbusni ma’qullash;",
+        "D": "Doimo o‘zgarmaydigan ijobiy munosabat, barqaror bo‘lmagan, barqaror salbiy munosabat;"
+    },
+    {
+        "savol": "Pedagogik faoliyatini mohirlik bilan boshqarish – bu ...",
+        "A": "Pedagogik mahoratdir",
+        "B": "Pedagogik vazifadir",
+        "C": "Pedagogik vaziyatdir",
+        "D": "Pedagogik texnikadir"
+    },
+    {
+        "savol": "Talabalarda aniq, real yoki sun’iy yaratilgan muammoli vaziyatni tahlil qilish malakalarini shakllantiradigan interaktiv metod bu - …..",
+        "A": "Keys-stadi",
+        "B": "Baliq skeleti",
+        "C": "Klaster",
+        "D": "Venn diagrammasi"
+    },
+    {
+        "savol": "Individning yangi g‘oyalarni ishlab chiqarishga tayyorligini tavsiflovchi qobiliyati bu - …..",
+        "A": "Kreativlik",
+        "B": "Eruditsiya",
+        "C": "Intuitsiya",
+        "D": "Evrika"
+    },
+    {
+        "savol": "Lotincha “og’ish” ma’nosini beruvchi so’z?",
+        "A": "Deviatsiya",
+        "B": "Metodologiya",
+        "C": "Korreksiya",
+        "D": "Kvalimetriya"
+    },
+    {
+        "savol": "Hal qilinishi zarur, biroq, hali yechish usuli noma'lum bo'lgan pedagogik xarakterdagi masala",
+        "A": "Pedagogik muammo",
+        "B": "Iqtisodiy muammo",
+        "C": "Ijtimoiy muammo",
+        "D": "Ilmiy muammo"
+    },
+    {
+        "savol": "Pedagogik diagnostika nima?",
+        "A": "Ta'lim-tarbiya jarayonining holati, dinamikasi va natijalarini o‘rganish, tahlil qilish hamda baholashga qaratilgan pedagogik faoliyat tizimidir",
+        "B": "Ta’lim sifatini, pedagogik ob’ektlar va jarayonlarni miqdoriy jihatdan baholash usullarini o‘rganadigan fan sohasidir",
+        "C": "Katta avlod tomonidan to‘plangan ijtimoiy tajriba, bilim va madaniyatni yosh avlodga tizimli ravishda yetkazish",
+        "D": "O‘qituvchining ta’lim va tarbiya jarayonini yuqori darajada, san’atkorona va samarali tashkil etishi"
+    },
+    {
+        "savol": "Pedagogik diagnostikaning asosiy maqsadi nima?",
+        "A": "Ta'lim-tarbiya jarayonining har tomonlama tahlil qilish, samaradorligini oshirish, o‘quvchi shaxsining rivojlanish dinamikasini ta’minlashdir",
+        "B": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish va har tomonlama rivojlantirish",
+        "C": "Tarbiyaviy va amaliy faoliyatni doimiy nazorat qilish, oʻquvchilar tafakkurini shakllantirish",
+        "D": "Ta’lim-tarbiya jarayonida\toʻqituvchining tarbiyalanuvchisiga nisbatan shaxsiy munosabatlarida namoyon boʻladigan faoliyat"
+    },
+    {
+        "savol": "Pedagogik diagnostika qaysi sohada qo‘llaniladi?",
+        "A": "Ta’lim va tarbiya sohasida",
+        "B": "Iqtisodiyot sohasida",
+        "C": "Ishlab chiqarish sohasida",
+        "D": "Texnika sohasida"
+    },
+    {
+        "savol": "Diagnostika so‘zining ma’nosi nima?",
+        "A": "Aniqlash",
+        "B": "O‘rganish",
+        "C": "Tarbiyalash",
+        "D": "Baholash"
+    },
+    {
+        "savol": "Pedagogik diagnostika natijalari nima uchun kerak?",
+        "A": "Pedagogik diagnostika natijalari ta'lim jarayonini boshqarish va uning sifatini oshirish uchun kerak",
+        "B": "Tarbiyaviy va amaliy faoliyatni doimiy nazorat qilish, oʻquvchilar tafakkurini shakllantirish uchun kerak",
+        "C": "Katta avlod tomonidan to‘plangan ijtimoiy tajriba, bilim va madaniyatni yosh avlodga tizimli ravishda yetkazish uchun kerak",
+        "D": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish va har tomonlama rivojlantirish uchun kerak"
+    },
+    {
+        "savol": "Pedagogik diagnostika tadqiqot usullariga qaysilar kiradi?",
+        "A": "Kuzatish, test, suhbat",
+        "B": "Kitob bilan ishlash",
+        "C": "Adabiyotlar tahlili",
+        "D": "Test, kitob bilan ishlash"
+    },
+    {
+        "savol": "Pedagogik diagnostikaning prognozlash funksiyasi nimaga xizmat qiladi?",
+        "A": "Ta’lim va tarbiya jarayonining kelajakdagi rivojlanishi, kutilayotgan natijalarni va o‘zgarishlarni oldindan tahlil qilishga xizmat qiladi",
+        "B": "Ta'lim-tarbiya jarayonini har tomonlama tahlil qilish, o‘quvchi shaxsining rivojlanish dinamikasini ta’minlashga xizmat qiladi",
+        "C": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish va har tomonlama rivojlantirishga xizmat qiladi",
+        "D": "Tarbiyaviy va amaliy faoliyatni doimiy nazorat qilish, oʻquvchilar tafakkurini shakllantirishga xizmat qiladi"
+    },
+    {
+        "savol": "Pedagogik diagnostikada “monitoring” tushunchasi nimani anglatadi?",
+        "A": "Ta’lim jarayonining holati, dinamikasi va natijalarini tizimli ravishda kuzatib borish, tahlil qilish hamda bashorat qilishni anglatadi",
+        "B": "Tarbiyaviy va amaliy faoliyatni doimiy nazorat qilish, oʻquvchilar tafakkurini shakllantirishni anglatadi",
+        "C": "Ta’lim-tarbiya jarayonida\toʻqituvchining tarbiyalanuvchisiga nisbatan shaxsiy munosabatlarida namoyon boʻlishini anglatadi",
+        "D": "O‘qituvchining ta’lim va tarbiya jarayonini yuqori darajada, san’atkorona va samarali tashkil etishini anglatadi"
+    },
+    {
+        "savol": "Pedagogik diagnostikada ishonchlilik tamoyili nimani anglatadi?",
+        "A": "Qo'llanilayotgan metodika, test yoki so'rovnoma natijalarining barqarorligini va takrorlanuvchanligini anglatadi",
+        "B": "Ta’lim va tarbiya jarayonining kelajakdagi rivojlanishi, kutilayotgan natijalarni va o‘zgarishlarni oldindan tahlil qilishni anglatadi",
+        "C": "Ta'lim-tarbiya jarayonini har tomonlama tahlil qilish, o‘quvchi shaxsining rivojlanish dinamikasini ta’minlashni anglatadi",
+        "D": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish va har tomonlama rivojlantirishni anglatadi"
+    },
+    {
+        "savol": "Pedagogik diagnostikaning differensiallash funksiyasi nimani anglatadi?",
+        "A": "Ta'lim oluvchilarni bilim darajasi, qobiliyati, psixofiziologik xususiyatlari ko‘ra turlicha guruhlarga ajratishni anglatadi",
+        "B": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish va har tomonlama rivojlantirishni  anglatadi",
+        "C": "Katta avlod tomonidan to‘plangan ijtimoiy tajriba, bilim va madaniyatni yosh avlodga tizimli ravishda yetkazishni anglatadi",
+        "D": "O‘qituvchining ta’lim va tarbiya jarayonini yuqori darajada, san’atkorona va samarali tashkil etishni anglatadi"
+    },
+    {
+        "savol": "Pedagogik diagnostikaning korreksion funksiyasi nimaga qaratilgan?",
+        "A": "Ta'lim va tarbiya jarayonidagi kamchiliklarni aniqlash hamda ularni tuzatishga qaratilgan",
+        "B": "O‘qituvchining ta’lim va tarbiya jarayonini yuqori darajada, san’atkorona va samarali tashkil etishga qaratilgan",
+        "C": "Ta’lim sifatini, pedagogik ob’ektlar va jarayonlarni miqdoriy jihatdan baholash usullarini o‘rganishga qaratilgan",
+        "D": "Ta’lim va tarbiya jarayonining kelajakdagi rivojlanishi, kutilayotgan natijalarni va o‘zgarishlarni oldindan tahlil qilishga qaratilgan"
+    },
+    {
+        "savol": "Pedagogik diagnostikada formativ baholashning asosiy vazifasi nima?",
+        "A": "O‘quvchi va o‘qituvchi o‘rtasida doimiy qayta aloqani ta'minlash orqali ta'lim sifatini yaxshilashdir",
+        "B": "Ta’lim sifatini, pedagogik ob’ektlar va jarayonlarni miqdoriy jihatdan baholash",
+        "C": "Ta'lim oluvchilarni bilim darajasi, qobiliyati, psixofiziologik xususiyatlarini o‘rganish",
+        "D": "Yosh avlodni hayotga, mehnatga tayyorlash, ta’lim-tarbiya berish va har tomonlama rivojlantirish"
+    },
+    {
+        "savol": "1-4  sinf o‘quvchilari uchun, o‘quvchilarning matnni o‘qish va tushunish darajasini  baholash, Xalqaro monitoringlash va baxolash tizimi.",
+        "A": "PIRLS",
+        "B": "TIMSS",
+        "C": "TALIS",
+        "D": "PISA"
+    },
+    {
+        "savol": "1-4  sinf o‘quvchilari uchun, o’quvchilarning matematika va tabiiy fanlarni  o‘zlashtirish sifatini   xalqaro monitoringlash va baxolash tizimi.",
+        "A": "TIMSS",
+        "B": "TALIS",
+        "C": "PIRLS",
+        "D": "PISA"
+    },
+    {
+        "savol": "Pedagogik diagnostikada suhbat usuli nima?",
+        "A": "Savol-javob orqali ma’lumot olish",
+        "B": "Rasm chizish orqali aniqlash",
+        "C": "Hisoblash o‘tkazish",
+        "D": "Mashq o‘tkazish"
+    },
+    {
+        "savol": "15 yoshli  o‘quvchilarning o’qish,matematika  va tabiy yo’nalishdagi fanlardan  savodxonlik darajasini baholash - …..",
+        "A": "PISA",
+        "B": "TIMSS",
+        "C": "TALIS",
+        "D": "PIRLS"
+    },
+    {
+        "savol": "Pedagogik diagnostikada obyektivlik nima?",
+        "A": "Xolislik",
+        "B": "Ishonchlilik",
+        "C": "Tasodifiylik",
+        "D": "Muntazamlilik"
+    },
+    {
+        "savol": "Pedagogik diagnostikada ishonchlilik nima?",
+        "A": "Natijalarning aniqligi",
+        "B": "Natijalarning mosligi",
+        "C": "Natijalarning maqbulligi",
+        "D": "Natijalarning muofiqligi"
+    },
+    {
+        "savol": "Pedagogik diagnostikada validlik nima?",
+        "A": "Testning maqsadga mosligi",
+        "B": "Jarayonga mosligi",
+        "C": "Obyektga mosligi",
+        "D": "Subyektga mosligi"
+    },
+    {
+        "savol": "Pedagogik diagnostikada eksperiment usuli nima?",
+        "A": "Ta'lim-tarbiya jarayonidagi muayyan hodisa yoki holatni maxsus tashkil etilgan, nazorat qilinadigan sharoitda o'rganish va tahlil qilish usuli",
+        "B": "Ta’lim jarayonining natijalarini xolisona aniqlash, tahlil qilish va baholash imkonini beruvchi maxsus nazorat usulidir",
+        "C": "Ta’lim-tarbiya jarayonini, o‘quvchilarning xulq-atvorini va faoliyatini bevosita yoki bilvosita kuzatish orqali ma’lumot to‘plash usuli",
+        "D": "Maxsus ishlab chiqilgan savollar yordamida respondentlardan kerakli ma’lumotlarni to‘plashning yozma so‘rov usuli"
+    },
+    {
+        "savol": "Pedagogik diagnostikada tahlil nima?",
+        "A": "Natijalarni o‘rganish",
+        "B": "Natijalarni yozish",
+        "C": "Natijalarni belgilash",
+        "D": "Natijalarni tasdiqlash"
+    },
+    {
+        "savol": "Diagnostika so’zi  qaysi tildan olingan",
+        "A": "Yunon tilidan",
+        "B": "Lotin tilidan",
+        "C": "Arab tilidan",
+        "D": "Ingliz tilidan"
+    },
+    {
+        "savol": "Pedagogik diagnostika – bu … ?",
+        "A": "ta’lim va tarbiya jarayonini aniqlash degani",
+        "B": "ta’lim va tarbiya jarayonini baxolash degani",
+        "C": "ta’lim va tarbiya jarayonini tekshirish degani",
+        "D": "ta’lim va tarbiya jarayonini nazoratqilish degani"
+    },
+    {
+        "savol": "“O‘quv jarayonining murakkab tarkibiy komponenti bo‘lib, o‘qituvchi va o‘quvchi faoliyatining barcha yo‘nalishlarini yoritishga, ular o‘rtasida ko‘p sonli aloqa va bog‘lanishlarni yuzaga keltiradi”. Ta’lim metodiga  berilgan ta’rif qaysi olimga tegishli?",
+        "A": "G.I.Shukina",
+        "B": "V.I.Zagvyazinskiy",
+        "C": "P.I.Podlasiy",
+        "D": "I.F.Xarlamov"
+    },
+    {
+        "savol": "“Ta’lim metodi – belgilangan maqsadga erishishni ta’minlovchi  algoritmlashtirilgan, muayyan mazmunga ega harakatlar tizimi”. Ta’lim metodiga  berilgan ta’rif qaysi olimga tegishli?",
+        "A": "P.I.Podlasiy",
+        "B": "V.I.Zagvyazinskiy",
+        "C": "V.A.Slastyonin",
+        "D": "I.F.Xarlamov"
+    },
+    {
+        "savol": "Ta’lim metodlari -  …",
+        "A": "O‘qitish va ta’lim masalalarini hal etish uchun o‘qituvchi va o‘quvchilarning birgalikdagi faoliyatlarining tartibga solingan usullaridir",
+        "B": "O‘quv maqsadlariga erishish uchun axborot berish va bilimlarni o‘zlashtirishni osonlashtiradigan moddiy va nomoddiy manbalar",
+        "C": "Ta’lim oluvchilar tomonidan egallanishi lozim bo‘lgan bilimlar, ko‘nikmalar, malakalar hamda shakllangan shaxsiy sifatlar tizimidir",
+        "D": "O‘quvchi yoki talaba erishishi kerak bo‘lgan va baholash mumkin bo‘lgan bilim, ko‘nikma hamda malakalar"
+    },
+    {
+        "savol": "An’anaviy ta’lim metodlari guruhi to‘g‘ri keltirilgan javobni belgilang.",
+        "A": "Og‘zaki, ko‘rgazmali, amaliy, nazorat",
+        "B": "Ilmiylik, tushunarlilik, tizimlilik",
+        "C": "Insonparvarlik, hamkorlik",
+        "D": "Yosh xususiyatlarini hisobga olish"
+    },
+    {
+        "savol": "O‘quv materialini bayon qilish metodlari qaysilar?",
+        "A": "Tushuntirish, ma’ruza, suhbat",
+        "B": "Namoyish etish, tasvirlash, ekskursiya",
+        "C": "Kitoblar bilan ishlash",
+        "D": "Og‘zaki va yozma nazorat"
+    },
+    {
+        "savol": "Ko‘rgazmali metod turlari qaysilar?",
+        "A": "Namoyish etish va tasvirlash",
+        "B": "Ma’ruza va  kitoblar bilan ishlash",
+        "C": "Hikoya qilish va tasvirlash",
+        "D": "Tushuntirish va suhbat"
+    },
+    {
+        "savol": "Amaliy metod turlari qaysilar ?",
+        "A": "Labaratoriya mashg‘uloti turlari, tajriba yoki sinov o‘tkazish, mashq va misollar yechish, olingan natijani umumlashtirish va xulosalash",
+        "B": "Tasvirlash, ekskursiya, namoyish etish",
+        "C": "Maktab ma’ruzasi, kitoblar bilan ishlash, ekskursiya",
+        "D": "Maktab ma’ruzasi, kitoblar bilan ishlash, ekskursiya, olingan natijani umumlashtirish va xulosalash"
+    },
+    {
+        "savol": "O‘quv materialini mantiq asosida uzatish va o‘zlashtirish metodlari qaysilar ?",
+        "A": "Induktiv, deduktiv",
+        "B": "Illustrasiya, demonstratsiya",
+        "C": "Reproduktiv, evristik",
+        "D": "Yozma nazorat, test"
+    },
+    {
+        "savol": "Quyidagilardan qaysi biri innovatsion pedagogik texnologiyaga kiradi?",
+        "A": "Muammoli ta’lim",
+        "B": "Ma’ruza usuli",
+        "C": "Mashq metodi",
+        "D": "Diktant yozish"
+    },
+    {
+        "savol": "O‘qish faoliyatini boshqarish metodlari qaysilar ?",
+        "A": "Mustaqil ishlar, o‘qituvchi rahbarligidagi ishlar",
+        "B": "Induktiv, deduktiv",
+        "C": "O‘quv munozara, ma’ruza",
+        "D": "Reproduktiv, evristik"
+    },
+    {
+        "savol": "O‘quv faoliyatini rag‘batlantirish metodlari qaysilar ?",
+        "A": "O‘qishga qiziqishni uyg‘otish, o‘qishda burch va mas’uliyatni shakllantirish",
+        "B": "Og‘zaki nazorat, yozma nazorat, laboratoriya-nazorat, test",
+        "C": "Mustaqish ishlar, o‘qituvchi rahbarligidagi ishlar, kitob bilan ishlash",
+        "D": "Illustrasiya, demonstratsiya, doska bilan ishlash"
+    },
+    {
+        "savol": "Ta’lim jarayonida nazorat metodlari qaysilar ?",
+        "A": "Og‘zaki nazorat, yozma nazorat, laboratoriya-nazorat, test",
+        "B": "O‘qishga qiziqishni uyg‘otish, og‘zaki nazorat, yozma nazorat",
+        "C": "Mustaqish ishlar, o‘qituvchi rahbarligidagi ishlar, kitob bilan ishlash",
+        "D": "Illustrasiya, demonstratsiya, doska bilan ishlash"
+    },
+    {
+        "savol": "Ta’lim vositalari - … ?",
+        "A": "O‘quv jarayonini turli vazifalarni bajarish uchun qo‘llaniladigan moddiy, ma’naviy va madaniy obyekt va predmetlar yig‘indisidir",
+        "B": "O‘qitish va ta’lim masalalarini hal etish uchun o‘qituvchi va o‘quvchilarning birgalikdagi faoliyatlarining tartibga solingan usullaridir",
+        "C": "Hikoya qilish, o‘quv materialini tushuntirish, ma’ruzasi, suhbat, darslik va kitoblar bilan ishlash",
+        "D": "Labaratoriya mashg‘uloti turlari, tajriba yoki sinov o‘tkazish, mashq va misollar yechish, olingan natijani umumlashtirish va xulosalash"
+    },
+    {
+        "savol": "Ta’limning ko‘rgazmali vositalari turlari qaysilar?",
+        "A": "Tasviriy, tabiiy, hajmli (modelli), texnik va audiovizual",
+        "B": "Induktiv, deduktiv, reproduktiv, evristik",
+        "C": "O‘quv munozara, ma’ruza, darslik va kitoblar bilan ishlash",
+        "D": "Illustrasiya, demonstratsiya, doska bilan ishlash"
+    },
+    {
+        "savol": "Ta’limning texnik vositalar turlari qaysilar?",
+        "A": "Visual, audio, audiovisual, virtual laboratoriyalar, kompyuterlar va noutbuklar, interaktiv doskalar, elektron darsliklar va o‘quv platformalari",
+        "B": "Induktiv, deduktiv, reproduktiv, evristik, Illustrasiya, demonstratsiya, doska bilan ishlash",
+        "C": "O‘quv munozara, ma’ruza, darslik va kitoblar bilan ishlash, deduktiv, reproduktiv, evristik",
+        "D": "Hikoya qilish, o‘quv materialini tushuntirish, ma’ruzasi, suhbat, darslik va kitoblar bilan ishlash"
+    },
+    {
+        "savol": "Innovatsion ta’limning asosiy maqsadi nima?",
+        "A": "Shaxsni har tomonlama rivojlantirish",
+        "B": "Bilimni mustahkamlash",
+        "C": "Bilimlarni zarur hajmini etkazish",
+        "D": "O‘quvchilarga tegishli yordam ko‘rsatish"
+    },
+    {
+        "savol": "Innovatsiya so‘zining ma’nosi nima?",
+        "A": "Ing. innovation – kiritilgan yangilik, ixtiro",
+        "B": "Fr. innovatio – kiritilgan yangilik, holat",
+        "C": "Yun. innovatios – tajriba, holat",
+        "D": "Nem. innovathion – fikr, g’oyalar"
+    },
+    {
+        "savol": "Ta’lim innovatsiyalariga to‘g‘ri ta’rif berilgan qatorni toping ?",
+        "A": "Ta’lim jarayonidagi muammoni yangicha yondashuv asosida yechish, samarali natijani kafolatlay  oladigan shakl, metod va texnologiyalar",
+        "B": "Ta’lim sohasi yoki o‘quv jarayonida mavjud muammoni yangicha yondashuv asosida yechish maqsadida qo‘llaniladi",
+        "C": "Sarflangan mablag‘ va kuchdan imkon qadar eng yuqori natijani olish",
+        "D": "Boshqarish va nazorat qilishga imkon beradigan o‘zgaruvchan mexanizmga ega"
+    },
+    {
+        "savol": "Ta’lim innovatsiyalari maqsadi nimadan iborat ?",
+        "A": "Sarflangan mablag‘ va kuchdan imkon qadar eng yuqori natijani olish",
+        "B": "Ta’lim jarayonidagi muammoni yangicha yondashuv asosida yechish, samarali natijani kafolatlay  oladigan shakl, metod va texnologiyalar",
+        "C": "Boshqarish va nazorat qilishga imkon beradigan o‘zgaruvchan mexanizmga ega",
+        "D": "Yangi g‘oyalar, tizim yoki faoliyat yo‘nalishini o‘zgatirishga qaratilgan aniq maqsadlar"
+    },
+    {
+        "savol": "Ta’lim innovatsiyalsining ko‘rinishi deganda nimani tushunasiz?",
+        "A": "Yangi g‘oyalar, tizim yoki faoliyat yo‘nalishini o‘zgatirishga qaratilgan aniq maqsadlar, noan’anaviy yondashuvlar, ilg‘or ish uslublari",
+        "B": "Boshqarish va nazorat qilishga imkon beradigan o‘zgaruvchan mexanizmga ega",
+        "C": "Sarflangan mablag‘ va kuchdan imkon qadar eng yuqori natijani olish",
+        "D": "Ta’lim jarayonidagi muammoni yangicha yondashuv asosida yechish, samarali natijani kafolatlay  oladigan shakl, metod va texnologiyalar"
+    },
+    {
+        "savol": "Pedagogik innovatsiyalar samaradorlik mezonlari qaysilar ?",
+        "A": "Optimallik, natijaviylik, ommaviylik",
+        "B": "Og‘zaki, yozma, ko‘rgazmalilik",
+        "C": "Optimallik, ko‘rgazmalilik, ommaviylik",
+        "D": "Optimallik, og‘zaki, natijaviylik"
+    },
+    {
+        "savol": "Ta’limning innovatsion shakllari qaysilar?",
+        "A": "Amaliy o‘yinlar, muammoli mashg‘ulotlar, interfaol ta’lim, modul-kredit tizimiga asoslangan o‘qitish, masofali o‘qitish, mahorat darslari",
+        "B": "Optimallik, ko‘rgazmalilik, ommaviylik",
+        "C": "Interfaol ta’lim, modul-kredit tizimiga asoslangan o‘qitish,",
+        "D": "Amaliy o‘yinlar, muammoli mashg‘ulotlar"
+    },
+    {
+        "savol": "Interfaollik deganda nima tushuniladi?",
+        "A": "Ikki yoki undan ortiq tomonning (insonlar, inson va kompyuter, yoki guruhlar) bir-biriga faol taʼsir koʻrsatishi va muloqot qilishi jarayonidir",
+        "B": "Ta’lim jarayonidagi muammoni yangicha yondashuv asosida yechish, samarali natijani kafolatlay  oladigan shakl, metod va texnologiyalar",
+        "C": "Yangi g‘oyalar, tizim yoki faoliyat yo‘nalishini o‘zgatirishga qaratilgan aniq maqsadlar, noan’anaviy yondashuvlar, ilg‘or ish uslublari",
+        "D": "Boshqarish va nazorat qilishga imkon beradigan o‘zgaruvchan mexanizmga ega"
+    },
+    {
+        "savol": "“Aqliy hujum” metodi -  …  ?",
+        "A": "Muayyan muammo yoki masala yuzasidan ko'p miqdordagi yangi g'oya va yechimlarni qisqa vaqt ichida to'plashga yo'naltirilgan metod",
+        "B": "Ma’lumotlar, g’oyalar va tushunchalar o’rtasidagi mantiqiy bog’liqlikni vizual shaklda aks ettiruvchi o’qitish va o’rganish vositalaridir",
+        "C": "Ma’lumotlarni  tarkiblashtirish va tarkibiy bo‘lib chiqish, o‘rganilayotgan tushunchalar o‘rtasidagi  aloka va o‘zaro bog‘liklikni o‘rnatish metodi",
+        "D": "2 va 3 hamda umumiy jihatlarni solishtirish yoki taqqoslash, tizimli fikrlash, solishtirish, tahlil qilish ko‘nikmalarini rivojlantirish metodi"
+    },
+    {
+        "savol": "Grafik organayzerlar nima?",
+        "A": "Ma’lumotlar, g’oyalar va tushunchalar o’rtasidagi mantiqiy bog’liqlikni vizual shaklda aks ettiruvchi o’qitish va o’rganish vositalaridir",
+        "B": "Amaliy yoki ilmiy muammolar yechish g‘oyasini jamoaviy yuzaga keltirish",
+        "C": "Muayyan muammo yoki masala yuzasidan ko'p miqdordagi yangi g'oya va yechimlarni qisqa vaqt ichida to'plashga yo'naltirilgan metod",
+        "D": "Sarflangan mablag‘ va kuchdan imkon qadar eng yuqori natijani olish"
+    },
+    {
+        "savol": "Ma’lumotlarni  tarkiblashtirish va tarkibiy bo‘lib chiqish, o‘rganilayotgan tushunchalar (voqea va xodisalar, mavzular) o‘rtasidagi  aloka va o‘zaro bog‘liklikni o‘rnatish usul va vositalari qaysilar ?",
+        "A": "”Klaster”, “Toifalash jadvali”, “Insert”, “B/B/B”, “Konseptual jadval”",
+        "B": "“T-jadval”, “Venn diagrammasi”",
+        "C": "“Nima uchun?”, “Baliq skeleti”, “Piramida”, “Nilufar guli” sxemalari,",
+        "D": "Tashkil etuvchi – fikriy jarayonlarni ko‘rgazmali taqdim etish"
+    },
+    {
+        "savol": "2 va 3 hamda umumiy jihatlarni solishtirish yoki taqqoslash, tizimli fikrlash, solishtirish, tahlil qilish ko‘nikmalarini rivojlantirish metodini belgilang.",
+        "A": "”Venn diagrammasi”",
+        "B": "“Aqliy hujum”",
+        "C": "“T-jadvali”",
+        "D": "“Klaster”"
+    },
+    {
+        "savol": "Bitta konsepsiya (ma’lumot) ning jihati o‘zaro solishtirish yoki ularni (ha/yo‘q, ha/qarshi) uchun. Tanqidiy mushohada rivojlantiradi. Ushbu metod qaysi metod hisoblanadi?",
+        "A": "”T-jadval”",
+        "B": "“Klaster”",
+        "C": "“Aqliy hujum”",
+        "D": "“Nilufar guli”"
+    },
+    {
+        "savol": "“SWOT tahlil” metodi o‘rganilayotgan muammoning qay jihatlarini o‘rganadi?",
+        "A": "Kuchli, kuchsiz, imkoniyatlari, to‘siqlarini o‘rganadi",
+        "B": "2 va 3 jihatlarni hamda umumiy tomonlarini solishtirish yoki taqqoslash yoki qarama-qarshi qo‘yish uchun qo‘llaniladi.",
+        "C": "Tashkil etuvchi – fikriy jarayonlarni ko‘rgazmali taqdim etish",
+        "D": "Umumiy, kuchli, kuchsiz"
+    },
+    {
+        "savol": "“Texnologiya”  so‘zining ma’nosi nimani anglatadi?",
+        "A": "“Mahorat yoki hunar haqidagi fan”",
+        "B": "“Namunali o‘qitaman”",
+        "C": "“Samarali tarbiyalayman”",
+        "D": "“Har tomonlama rivojlantiraman”"
+    },
+    {
+        "savol": "Interfaol metod deganda nima tushuniladi ?",
+        "A": "Ta’lim oluvchini jarayon markaziga qo‘yadigan, uni mustaqil fikrlashga va faol ishtirok etishga undaydigan o‘qitish metodi",
+        "B": "Tizimli fikrlash, solishtirish, taqqoslash, tahlil qilish ko‘nikmalarini rivojlantirish metodi",
+        "C": "Amaliy o‘yinlar, modul-kredit tizimiga asoslangan o‘qitish, masofali o‘qitish metodi",
+        "D": "Ta’lim jarayonida mavjud muammoni yangicha yondashuv asosida yechish maqsadida qo‘llanililadigan metod"
+    },
+    {
+        "savol": "“Keys-stadi”  metodining qisqacha ma’nosi nima ?",
+        "A": "Ing. “case” – metod, “study” – muammoli vaziyat; muammoli vaziyatlarni tahlil qilish)",
+        "B": "Nem. “study” - bir yoqdan ikkinchi yoqqa o‘tgan, ikki tomoni ochiq",
+        "C": "Fr. “key” – kiritilgan yangilik, holat",
+        "D": "Yun. “study” - ikki tomoni ochiq"
+    },
+    {
+        "savol": "Innovatsion jarayonining asosiy belgisi nima?",
+        "A": "Yangilik va samaradorlik",
+        "B": "Barqarorlik va totuvlik",
+        "C": "Qat’iylik va irodaviylik",
+        "D": "Nazoratning kuchliligi"
+    },
+    {
+        "savol": "Innovatsion texnologiyalarni joriy etishda asosiy omil nima?",
+        "A": "Inson resurslari, bilim, intellektual salohiyat",
+        "B": "Дидактик талабларга жавоб берадиган таълим технологиялари",
+        "C": "Ўқув фанлари бўйича тайyorlangan darsliklar",
+        "D": "O‘quvchilarning ma’naviy barkamolligi"
+    },
+    {
+        "savol": "Ta’limda AKT (axborot-kommunikatsiya texnologiyalari) ning roli nima?",
+        "A": "О‘quv jarayonini modernizatsiya qilish, ta’lim sifatini oshirish va bilimlarni osonroq yetkazib berishda hal qiluvchi rol o‘ynaydi",
+        "B": "Amaliy o‘yinlar, modul-kredit tizimiga asoslangan o‘qitish, masofali o‘qitishda hal qiluvchi rol o‘ynaydi",
+        "C": "Tizimli fikrlash  va tahlil qilish ko‘nikmalarini rivojlantirishda hal qiluvchi rol o‘ynaydi",
+        "D": "Sarflangan mablag‘ va kuchdan imkon qadar eng yuqori natijani olishda hal qiluvchi rol o‘ynaydi"
+    },
+    {
+        "savol": "“Interfaol” tushunchasi nimani anglatadi?",
+        "A": "O‘zaro harakat qilish, muloqotga kirishish yoki suhbat qurish qobiliyatini anglatadi",
+        "B": "O‘qituvchining ta’lim jarayonida faol bo‘lishi anglatadi",
+        "C": "Ta’lim texnologiyadan o’quv mashg’ulotlarida unumli foydalanishni anglatadi",
+        "D": "Fanlardan topshiriqlarni bajarishda internet ma’lumotlaridan samarali  foydalanishni anglatadi"
+    },
+    {
+        "savol": "STEAM ta’lim tizimi nima?",
+        "A": "Fan, texnologiya, muhandislik, san’at va matematika fanlarini integratsiyalashgan holda o‘qitishga asoslangan ta’lim tizimidir",
+        "B": "Интернет ва рақамли технологиялар yordamida, o‘quvchi va o‘qituvchi masofadan turib muloqot qiladigan zamonaviy tizim",
+        "C": "Imkoniyati cheklangan shaxslarning boshqalar bilan teng sharoitda bilim olishini ta’minlovchi tizim",
+        "D": "Sinf-dars tizimiga asoslangan, o‘qituvchi va o‘quvchining bevosita muloqotini nazarda tutuvchi tizim"
+    },
+    {
+        "savol": "O‘rta Osiyoda Sharq uyg‘onish davrining ikkinchi bosqichi?",
+        "A": "XIV-XV asrlar",
+        "B": "XI-XV asrlar",
+        "C": "IX-XII asrlar",
+        "D": "X-XII asrlar"
+    },
+    {
+        "savol": "Ulug‘bekning falakkiyot maktabi o‘z davrining akademiyasi qanday nomlangan?",
+        "A": "“Dorul-ilm”",
+        "B": "“Ziji Ko‘ragoniy”",
+        "C": "“Maktab ul-Muxtasar”,",
+        "D": "“Maktabi-Mubayyin”,"
+    },
+    {
+        "savol": "XIX asr Qo‘qon madaniy muhitning ko‘zga ko‘ringan vakillaridan biri yetuk shoira va maktabdor muallimalardandir.?",
+        "A": "Jahon otin Uvaysiy",
+        "B": "Nodirabegim",
+        "C": "Zebiniso",
+        "D": "Bibixonim"
+    },
+    {
+        "savol": "XV asrda Markaziy Osiyoda qaysi fan keng rivoj topdi?",
+        "A": "Tarix",
+        "B": "Astronomiya",
+        "C": "Fiqh",
+        "D": "Riyoziyot"
+    },
+    {
+        "savol": "Ulug‘bek madrasasining o‘ziga xos jihati nimada edi?",
+        "A": "Diniy va aniq fanlar integratsiyasi",
+        "B": "Faqat diniy fanlar o‘qitilishi",
+        "C": "Falsafani rivojlantirgan",
+        "D": "Astronomiya o ‘qitilgan"
+    },
+    {
+        "savol": "XV asrda madrasalarda “ilmiy bahs” usuli orqali nimani rivojlantirgan?",
+        "A": "Mantiqiy tafakkur va mustaqil fikrlashni",
+        "B": "Diniy urf-odatlarning kuchayishini",
+        "C": "Ilm-fan va ma’naviyatning uyg‘unlashuvini",
+        "D": "Savdo ko‘nikmalarini"
+    },
+    {
+        "savol": "XV-XVI asrlarda shahar va qishloqlarda, ovullarda ochilgan maktablarda bolalarni o‘qitish nechi yoshdan boshlandi?",
+        "A": "6",
+        "B": "7",
+        "C": "14",
+        "D": "5"
+    },
+    {
+        "savol": "Madrasa - O‘rta Osiyoda nechinchi asrda paydo bo‘lgan?",
+        "A": "IX asrda paydo bo‘lgan",
+        "B": "VII asrda paydo bo‘lgan",
+        "C": "VIII asrda paydo bo‘lgan",
+        "D": "XI asrda paydo bo‘lga"
+    },
+    {
+        "savol": "Qaysi Buxoro xoni 1001 ta rabot va sardobalar qurdirdi?",
+        "A": "Abdullaxon",
+        "B": "Amir Nasrullo",
+        "C": "Muhammad Rahimxon",
+        "D": "Amir Muzaffar"
+    },
+    {
+        "savol": "Madrasa nechi bosqichdan iborat bo‘lgan?",
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "2"
+    },
+    {
+        "savol": "“Olti san’at” fanlarini o‘z ichiga olgan o‘quv dasturlari qaysi mamlakat ta’lim tizimida qo‘llanila boshlagan?",
+        "A": "Eramizdan avvalgi XVI-XI asrlarda qadimgi Xitoy ta’lim tizimida",
+        "B": "Eramizdan avvalgi X-VII asrlarda qadimgi Misr ta’lim tizimida",
+        "C": "Eramizdan avvalgi VII-V asrlarda qadimgi Bobil ta’lim tizimida",
+        "D": "Eramizdan avvalgi V-III asrlarda qadimgi Yunoniston ta’lim tizimida"
+    },
+    {
+        "savol": "“Olti san’at” fanlari o‘z ichiga qanday fanlarni olgan?",
+        "A": "Axloq, yozish, sanash, musiqa, kamondan o‘q otish, otlarni boshqarish",
+        "B": "Matematika, axloq, ritorika, musiqa, dialektika, astronomiya",
+        "C": "Grammatika, geometriya, dialektika, ritorika, musiqa, arifmetika",
+        "D": "Arifmetika, falsafa, astronomiya, gimnatika, jang san’ati, rassomchilik"
+    },
+    {
+        "savol": "“Yetti san’at” fanlarini o‘z ichiga olgan ta’lim dasturlari qachondan va qaerda qo‘llanila boshlagan?",
+        "A": "Eramizning V asridan boshlab Rim imperiyasida",
+        "B": "Eramizning  VI asridan boshlab Yunonistonda",
+        "C": "Eramizning  IX asridan boshlab Bag‘dodda",
+        "D": "Eramizning  XII asridan boshlab Misrda"
+    },
+    {
+        "savol": "“Yetti san’at” fanlari sifatida qanday fanlar e’tirof etilgan?",
+        "A": "Grammatika, ritorika, dialektika, arifmetika, geometriya, astronomiya, musiqa",
+        "B": "Arifmetika, falsafa, astronomiya, gimnatika, jang san’ati, rassomchilik",
+        "C": "Matematika, axloq, ritorika, musiqa, dialektika, astronomiya",
+        "D": "Axloq, yozish, sanash, musiqa, kamondan o‘q otish, otlarni boshqarish"
+    },
+    {
+        "savol": "Trivium fanlari qanday fanlarni o‘z ichiga oladi?",
+        "A": "Grammatika, ritorika, dialektika",
+        "B": "Arifmetika, geometriya, astronomiya, musiqa",
+        "C": "Arifmetika, falsafa, astronomiya",
+        "D": "Grammatika, geometriya, dialektika, ritorika,"
+    },
+    {
+        "savol": "Kvadrivium fanlari qanday fanlarni o‘z ichiga oladi?",
+        "A": "Arifmetika, geometriya, astronomiya, musiqa",
+        "B": "Grammatika, geometriya, dialektika, ritorika,",
+        "C": "Falsafa, astronomiya arifmetika",
+        "D": "Geometriya, astronomiya, musiqa"
+    },
+    {
+        "savol": "Yangi usul maktablari uchun yozilgan «Kitob ul-atfol» («Bolalar uchun kitob») nomli qo‘llanma muallifi kim?",
+        "A": "Mahmudxo‘ja Behbudiy",
+        "B": "Abduqodir Shakuriy",
+        "C": "Abdurauf Fitrat",
+        "D": "Saidahmadxo‘ja Siddiqiy"
+    },
+    {
+        "savol": "Toshkentning Beshyog‘och dahasida 1917 yil dekabrda tashkil etilgan xotin-qizlar maktabining asoschisi kim?",
+        "A": "B.Jalilova",
+        "B": "M. Sidiqova",
+        "C": "T.Solihova",
+        "D": "M.Ahmedova"
+    },
+    {
+        "savol": "O‘zbekistonda umumiy yetti yillik majburiy umumiy o‘rta ta’lim qachon joriy qilingan?",
+        "A": "1949 yilda",
+        "B": "1947 yilda",
+        "C": "1929 yilda",
+        "D": "1940 yilda"
+    },
+    {
+        "savol": "O‘zbekistonda umumiy sakkiz yillik majburiy umumiy o‘rta ta’lim qachon joriy qilingan?",
+        "A": "1959 yilda",
+        "B": "1955 yilda",
+        "C": "1969 yilda",
+        "D": "1965 yilda"
+    },
+    {
+        "savol": "O‘zbekistonda umumiy o‘n yillik majburiy umumiy o‘rta ta’lim qachon joriy qilingan?",
+        "A": "1975 yilda",
+        "B": "1965 yilda",
+        "C": "1985 yilda",
+        "D": "1995 yilda"
+    },
+    {
+        "savol": "Sovet tuzumi davrida 11 yillik  majburiy umumiy o‘rta ta’limga nechanchi yildan boshlab o‘tilgan?",
+        "A": "1984 yilda",
+        "B": "1974 yilda",
+        "C": "1988 yilda",
+        "D": "1978 yilda"
+    },
+    {
+        "savol": "«Taraddud birla maktabda o‘qing o‘g‘lonlar, o‘g‘lonlar. Bo‘lursiz bir kun olamda zo‘r insonlar, o‘g‘lonlar». Bu to‘rtlikning muallifi kim?",
+        "A": "Abdulla Avloniy",
+        "B": "Hamza Niyoziy",
+        "C": "Abdurauf Fitrat",
+        "D": "Mahmudxo‘ja Behbudiy"
+    },
+    {
+        "savol": "Pedagogiya - bola tarbiyasining fani demakdir». Pedagogikaga bu ta’rif kim tomonidan berilgan?",
+        "A": "Abdulla Avloniy",
+        "B": "Abduqodir Shakuriy",
+        "C": "Abdurauf Fitrat",
+        "D": "Mahmudxo‘ja Behbudiy"
+    },
+    {
+        "savol": "«Rahnomai savod» alifbosini va «Tovush harf» metodini ishlab chiqqan pedagog olimni ko‘rsating.",
+        "A": "Abduqodir Shakuriy",
+        "B": "Mahmudxo‘ja Behbudiy",
+        "C": "Hamza Niyoziy",
+        "D": "Abdulla Avloniy"
+    },
+    {
+        "savol": "Behbudiy ochgan maktabda ta’lim jarayoni necha bosqichdan iborat bo‘lgan?",
+        "A": "2 bosqichdan",
+        "B": "4 bosqichdan",
+        "C": "3 bosqichdan",
+        "D": "5 bosqichdan"
+    },
+    {
+        "savol": "«O‘qish kitobi» va «Yengil adabiyot» o‘quv qo‘llanmalarining muallifi kim?",
+        "A": "Hamza Niyoziy",
+        "B": "Abdurauf Fitrat",
+        "C": "Mahmudxo‘ja Behbudiy",
+        "D": "Abduqodir Shakuriy"
+    },
+    {
+        "savol": "Turkistonda birinchi bo‘lib «Yetimlar va kambag‘allar bolalari» uchun maktab ochgan ma’rifatparvar pedagogni ko‘rsating.",
+        "A": "Hamza Niyoziy",
+        "B": "Abdurauf Fitrat",
+        "C": "Abdulla Avloniy",
+        "D": "Abduqodir Shakuriy"
+    },
+    {
+        "savol": "Pedagogika olamiga “savol-javob” va «evristik» suhbat metodini olib kirgan faylasuf olim kim?",
+        "A": "Suqrot",
+        "B": "Platon",
+        "C": "Arastu",
+        "D": "Demokrit"
+    },
+    {
+        "savol": "“Sinf-dars tizimi” ning asoschisi keltirilgan javobni belgilang.",
+        "A": "Yan Amos Komenskiy",
+        "B": "Konstantin Ushinskiy",
+        "C": "Iogann Pestalossi",
+        "D": "Vasiliy Suxomlinskiy"
+    },
+    {
+        "savol": "Pedagogika tarixini o‘rganish bo‘lajak o‘qituvchiga nima uchun muhim?",
+        "A": "Umumpedagogik madaniyatini shakllantirish uchun muhim",
+        "B": "Insoniyatning tarixiy taraqqiyotini bilish uchun muhim",
+        "C": "Xalqning urf-odat va an’analarini bilish uchun muhim",
+        "D": "Boshqa xalqlarning yutug‘ini o‘rganishi uchun muhim"
+    },
+    {
+        "savol": "Ibtidoiy jamiyat davrida kishilarning mehnat faoliyatiga ko‘ra uch guruhga bo‘lingan. Bular qaysi javobda to‘g‘ri ko‘rsatilgan.",
+        "A": "Bolalar  va o‘smirlar, hayot va mehnatda to‘la ishtrok etuvchilar, keksalar",
+        "B": "Go‘daklar, bolalar va o‘smirlar",
+        "C": "O‘smirlar, balog‘at yoshiga yetgan kishilar, mehnatga layoqatsiz kishilar",
+        "D": "Ayollar, erkaklar va qariyalar"
+    },
+    {
+        "savol": "Zardushtiylik axloqiy ta’limotining muqaddas uchligi keltirilgan javobni belgilang.",
+        "A": "Ezgu fikr, ezgu so‘z, ezgu amal",
+        "B": "Ezgu niyat, ezgu ixlos, ezgu amal",
+        "C": "Ezgu kalom, ezgu hayol, ezgu tilak",
+        "D": "Ezgu so‘z, ezgu qalb, ezgu ish"
+    },
+    {
+        "savol": "“Mehnat axloqiylikni asosi, saxovatlilik belgisi” deb, qaysi ta’limotda ko‘rsatilgan?",
+        "A": "Zardushtiylik",
+        "B": "Mazdakiylik",
+        "C": "Naqshbandiya",
+        "D": "Kubroviya"
+    },
+    {
+        "savol": "Hadis ilmining yaratilishida oltin davr qaysi asrga to‘g‘ri keladi?",
+        "A": "VIII-IX asrlar",
+        "B": "X-XI asrlar",
+        "C": "XIV-XV asrlar",
+        "D": "XVI- XVII asrlar"
+    },
+    {
+        "savol": "Sharq “uyg‘onish davri” ilm-fan rivojlanishidagi uch yo‘nalish bular - .....",
+        "A": "Matematika-tabiiyot, ijtimoiy-falsafiy, ta’limiy-axloqiy;",
+        "B": "Ta’limiy-falsafiy, ta’limiy-axloqiy, matematika-tabiiyot",
+        "C": "Ta’limiy-axloqiy, ijtimoiy-gumanitar, ijtimoiy-iqtisodiy",
+        "D": "Matematika-tabiiyot, ijtimoiy-iqtisodiy, ta’limiy-tarbiyaviy"
+    },
+    {
+        "savol": "Markaziy Osiyoda birinchi bo‘lib ta’lim va tarbiyaga ta’rif bergan alloma kim?",
+        "A": "Abu Nasr Forobiy",
+        "B": "Al Xorazmiy",
+        "C": "Al Farg‘oniy",
+        "D": "Abu Rayxon Beruniy"
+    },
+    {
+        "savol": "“Inson kamolotida uch narsa «irsiyat, muhit, tarbiya» muhim, degan fikrni ilk bor ilgari surgan alloma keltirilgan javobni belgilang.",
+        "A": "Beruniy",
+        "B": "Forobiy",
+        "C": "Ibn Sino",
+        "D": "Al Xorazmiy"
+    },
+    {
+        "savol": "«Donishnoma» asari muallifi qaysi javobda to‘g‘ri keltirilgan?",
+        "A": "Ibn Sino",
+        "B": "Forobiy",
+        "C": "Beruniy",
+        "D": "Moturidiy"
+    },
+    {
+        "savol": "“Bilimga intilish» har bir musulmon va muslima uchun farzdir”. Ushbu fikr muallifini toping?",
+        "A": "Mirzo Ulug‘bekka",
+        "B": "Amir Temurga",
+        "C": "Alisher Navoiyga",
+        "D": "Boburga"
+    },
+    {
+        "savol": "«Boburnoma» qaysi tilda yozilgan",
+        "A": "Eski o‘zbek tilida",
+        "B": "Fors tilida",
+        "C": "Arab tilida",
+        "D": "Hind tilida"
+    },
+    {
+        "savol": "Zahiriddin Muhammad Boburning farzand tarbiyasiga doir usullari to‘g‘ri ko‘rsatilgan qatorni aniqlang.",
+        "A": "Ota-ona farmonini bajarishi, barcha insonlarga yaqinlikni his etish",
+        "B": "O‘zida qat’iyatlilikni tarbiyalash, talabchanlikni oshirish",
+        "C": "Insonlarga mehr ko‘rsatish, dushmanga nafratda bo‘lish",
+        "D": "Barcha bilan do‘stona munosabatda bo‘lish, namuna ko‘rsatish"
+    },
+    {
+        "savol": "Markaziy Osiyo mutafakkirlaridan qaysi alloma birinchi marta bolalarni jamoa bo‘lib maktabda o‘qitishning ahamiyatini ilmiy asoslab bergan?",
+        "A": "Ibn Sino",
+        "B": "Beruniy",
+        "C": "Forobiy",
+        "D": "Al Xorazmiy"
+    },
+    {
+        "savol": "Qaysi asarda juvonmardlik yo‘lini tanlagan yoshlarga «ko‘zni yomon narsadan, qulni yomon ishdan» asrash tavsiya etilgan",
+        "A": "Kaykovusning ”Qobusnoma” asarida",
+        "B": "Ibn Sinoning “Donishnoma” asarida",
+        "C": "Beruniyning “Hindiston” asarida",
+        "D": "Fariduddun Attorning “Pandnoma” asarida"
+    },
+    {
+        "savol": "“Ey farzand, ogoh bo‘lki, xunarsiz kishi hamisha foydasiz bo‘lur va hech kishiga naf yetkurmas”. Bu fikr qaysi asardan olingan?",
+        "A": "“Qobusnoma”",
+        "B": "“Ash-Shifo”",
+        "C": "“Geodeziya”",
+        "D": "“Donishnoma"
+    },
+    {
+        "savol": "“Qobiliyatlini tarbiya kilmaslik zulmdir va qobiliyatsizga tarbiya hayf”. Yuqoridagi fikrning muallifi kim?",
+        "A": "Alisher Navoiy",
+        "B": "Yusuf Xos Xojib",
+        "C": "Ahmad Yugnakiy",
+        "D": "Abdurahmon Jomiy"
+    },
+    {
+        "savol": "Alisher Navoiyning “Hayrat ul-abror” asarida odob-axloqqa doir asosiy g‘oyalar keltirilgan javobni belgilang.",
+        "A": "Adolat, muruvvat, saxiylik, odob, kamtarlik, qanoat, insof",
+        "B": "Sevgi, kamtarlik, oliyjanoblik, mehnatsevarlik",
+        "C": "Axloq, qanoat, sabr, shijoat, millatparvarlik",
+        "D": "To‘g‘rilik, mehribonlik, insoniylik, sabrlilik"
+    },
+    {
+        "savol": "Alisher Navoiy Hirotda qurdirgan madrasasiga qanday nom bergan?",
+        "A": "Ixlosiya",
+        "B": "Badi’a",
+        "C": "Halosiya",
+        "D": "Shifoxiya"
+    },
+    {
+        "savol": "“Ustoz, muallimsiz qolganda zamon nodonlikdan qaro bo‘lurdi jahon”. Bu satrlar muallifi kim?",
+        "A": "Alisher Navoiy",
+        "B": "Abdurahmon Jomiy",
+        "C": "Jaloliddin Davoniy",
+        "D": "Yusuf Xos Hojib"
+    },
+    {
+        "savol": "“Muallim bu - ma’naviy padar” iborasi qaysi allomaning fikriga mansub?",
+        "A": "Jaloliddin Davoniy",
+        "B": "Husayn Voiz Koshifiy",
+        "C": "Yusuf Xos Hojib",
+        "D": "Ahmad Yugnakiy"
+    },
+    {
+        "savol": "Movarounahrdagi dastlabki diniy maktablar tizimi. . .",
+        "A": "Boshlang‘ich diniy maktab, otinoyilar maktabi, qorixona, dalilxona, madrasa",
+        "B": "Qorixona, otinoyi maktablari",
+        "C": "Madrasa, machitlar qoshidagi maktab, qorixona, qissaxonalar",
+        "D": "Qissaxona, madrasa, boshlang‘ich diniy maktab"
+    },
+    {
+        "savol": "Ibtidoiy jamoa davrlarida tarbiyaning yuzaga kelishiga sabab bo‘lgan shart-sharoitlar nimalardan iborat edi?",
+        "A": "Ibtidoiy kishilarning mexnat faoliyati va bunda tarkib topgan ijtimoiy munosabatlar",
+        "B": "Kohinlar va oqsoqollarning maqsadga muvofiq faoliyati",
+        "C": "Bolalarning kattalarga taqlidi",
+        "D": "Kishilarning o‘z nasil-nasabini davom ettirishda tabiiy-biologik negizga asoslanishi"
+    },
+    {
+        "savol": "Turkiy tildagi yaratilgan dastlabki ta’limiy-axloqiy asar qaysi?",
+        "A": "Devoni lug‘atit turk",
+        "B": "Qutadg‘u bilig",
+        "C": "Xibbat ul- xaqoyiq",
+        "D": "Mahbub ul qulub"
+    },
+    {
+        "savol": "«Takrorlash bilimning onasidir». Ushbu ibora qaysi pedagog olimning fikriga mansub?",
+        "A": "Ushinskiy",
+        "B": "Shakuriy",
+        "C": "Xamza",
+        "D": "Komenskiy"
+    },
+    {
+        "savol": "Istiqlolga erishganimizga qadar tarbiya jarayoni ...",
+        "A": "Yevropa pedagogikasiga asoslangan edi.",
+        "B": "Milliy va umuminsoniy qadriyatlarga asoslangan edi.",
+        "C": "Ijtimoiy tarbiya asosida rivojlangan edi.",
+        "D": "Sharq  pedagogikasiga asoslangan edi"
+    },
+    {
+        "savol": "O‘rta Osiyoda ilmiy – pedogogik asarlarning paydo bo‘lishi qaysi tarixiy davrga to‘g‘ri keladi?",
+        "A": "IX-XII asrlar",
+        "B": "VII-VIII asrlar",
+        "C": "XIII-XV asrlar",
+        "D": "XIX asrlar"
+    },
+    {
+        "savol": "“Temur tuzuklari”da jamoani boshqaruvchi rahbar fazilatlari sifatida nimalar ko‘rsatiladi?",
+        "A": "Ishbilarmon, mard, maslaxat olmoq, adolatli bo‘lmoq",
+        "B": "Adolatli, jasur, uddaburon bo‘lish, ishchan bo‘lish",
+        "C": "Namunali oila boshlig‘i bo‘lish, mard, jasur",
+        "D": "Tadbirkor, oqil, namunali fuqaro"
+    },
+    {
+        "savol": "Movarounnahrda  davlat arboblaridan kim XV asrda maktablar islohotini o‘tkazdi?",
+        "A": "Mirzo Ulug‘bek",
+        "B": "Amir Temur",
+        "C": "Bobur",
+        "D": "Alisher Navoiy"
+    },
+    {
+        "savol": "Ta’lim muassasasini akkreditatsiyalash nima?",
+        "A": "Ta’lim muassasasiga o‘quv va tarbiyaviy ishlarni olib borish huquqi, vakolatining berilishidir",
+        "B": "Davlat tomonidan ta’limning mazmuni va sifatiga nisbatan belgilanadigan talablar majmui",
+        "C": "Ta’limning tuzilmasiga, mazmuniga va uni amalga oshirish shart-sharoitlariga, hamda kasbiy sifatlariga qo‘yiladigan majburiy talablar",
+        "D": "Malaka berish bilan yakunlanadigan muayyan kasbiy tayyorgarlik turining nomi"
+    },
+    {
+        "savol": "Ta’lim muassasasi faoliyatini attestatsiyadan o‘tkazish nima?",
+        "A": "Ta’lim muassasasi faoliyatining qonun talablariga muvofiq izchil, tizimli amalga oshirilayotganligini tahlil qilish va baholash sanaladi",
+        "B": "Ta’lim muassasasiga o‘quv va tarbiyaviy ishlarni olib borish huquqi, vakolatining berilishidir",
+        "C": "Ta’limning tuzilmasiga, mazmuniga va uni amalga oshirish shart-sharoitlariga, hamda kasbiy sifatlariga qo‘yiladigan majburiy talablar",
+        "D": "Davlat tomonidan ta’limning mazmuni va sifatiga nisbatan belgilanadigan talablar majmui"
+    },
+    {
+        "savol": "Ta’lim tashkilotlarining attestatsiyasi qanday muddatda o‘tkaziladi?",
+        "A": "Har 5 yilda",
+        "B": "Har 4 yilda",
+        "C": "Har 3 yilda",
+        "D": "Har yili"
+    },
+    {
+        "savol": "Ta’lim tashkiloti pedagogik faoliyatini boshqarish nima?",
+        "A": "Pedagogik jarayonini rejalashtirish, tashkil etish, rag‘batlantirish, natijalarni nazorat va tahlil qilish",
+        "B": "Ta’lim muassasalarini tanlashda huquq va erkinlik berishni kengaytirish, davlat-jamoatchilik boshqaruviga erishish",
+        "C": "Umumiy o‘rta ta’lim muassasasi faoliyatini samarali tashkil etishga yo‘naltirilgan",
+        "D": "Davlat va jamoatchilik hamkorligida o‘qituvchilar, o‘quvchilar, otaonalarga huquq va erkinlik berishni kengaytirish"
+    },
+    {
+        "savol": "Ta’lim tizimini jamoatchilik asosida boshqarish deganda nima tushuniladi?",
+        "A": "O‘qituvchilar, o‘quvchilar, ota-onalar va jamoatchilik vakillaridan iborat pedagogik Kengashning faoliyatini samarali tashkil etish tushuniladi",
+        "B": "Pedagogik jarayonini rejalashtirish, tashkil etish, rag‘batlantirish, natijalarni nazorat va tahlil qilish",
+        "C": "Ta’limning tuzilmasiga, mazmuniga va uni amalga oshirish shart-sharoitlariga, hamda kasbiy sifatlariga qo‘yiladigan majburiy talablar",
+        "D": "Davlat tomonidan ta’limning mazmuni va sifatiga nisbatan belgilanadigan talablar majmui"
+    },
+    {
+        "savol": "O‘zbekiston Respublikasi Maktabgacha va maktab ta’lim vazirligi negizidagi mahalliy organlar qaysilar?",
+        "A": "Viloyat boshqarmalari, shahar  va tuman bo‘limlari",
+        "B": "Barkamol avlod uylari, umumiy o‘rta maktablar",
+        "C": "Maktabdan tashqari ta’lim, ta’lim markazlari",
+        "D": "Kasb-hunar maktablari va akademik litseylar"
+    },
+    {
+        "savol": "Ta’lim muassasasining ichki boshqaruvi qanday vazifalarni hal qilishga yo‘naltiriladi?",
+        "A": "Pedagogik jarayonni tahlil qilish, maqsad qo‘yish va rejalashtirish, tashkil etish, maktab ichki boshqaruvini nazorat qilish, tartibga solish",
+        "B": "Ta’lim tizimini boshqarishning demokratlashtirish va insonparvarlashtirish",
+        "C": "Ta’lim tizimini boshqarishda shaxsga alohida hurmat bilan munosabatda bo‘lish, unga ishonish",
+        "D": "O‘quvchi va o‘qituvchining huquq va manfaatlarini himoya qilish, o‘z iste’dodlari, kasbiy mahoratlarini erkin namoyon etish"
+    },
+    {
+        "savol": "“Kadrlarni tanlov, shartnoma asosida ishga qabul qilish, o‘qituvchilar va o‘quvchilarning o‘z iste’dodlari, kasbiy mahoratlarini erkin namoyon etish uchun sharoit yaratish”. Ushbu mazmun pedagogik tizimni boshqarishning qaysi prinsipiga mos?",
+        "A": "Pedagogik tizimni boshqarishning demokratlashtirish va insonparvarlashtirish",
+        "B": "Pedagogik tizimni boshqarishning tizimliligi va yagonaligi",
+        "C": "Boshqarishda markazlashtirilgan va markazlashtirilmagan holatlarning ratsional uyg‘unligi",
+        "D": "Ta’lim muassasasini boshqarishda yakka hokimlik bilan jamoatchilik boshqaruvi birligi"
+    },
+    {
+        "savol": "“Tizimning yagonaligi hamda bo‘laklar, tarkibiy qismlarga ajratish mumkinligi, tizim ichki tuzilishining mavjudligi, tizimning integratsiyalanishi”. Ushbu mazmun pedagogik tizimni boshqarishning qaysi prinsipiga mos?",
+        "A": "Pedagogik tizimni boshqarishning tizimliligi va yagonaligi",
+        "B": "Pedagogik tizimni boshqarishning demokratlashtirish va insonparvarlashtirish",
+        "C": "Pedagogik tizimni boshqarishning tizimliligi va yagonaligi",
+        "D": "Ta’lim muassasasini boshqarishda yakka hokimlik bilan jamoatchilik boshqaruvi birligi"
+    },
+    {
+        "savol": "Ta’lim muassasasi faoliyati samaradorligini aniqlashda qo‘llaniladigan pedagogik tahlilning qanday turlari mavjud?",
+        "A": "Kundalik tahlil, tizimli tahlil, yakuniy tahlil",
+        "B": "Oylik tahlil, chorak tahlil, yillik tahlil",
+        "C": "Chorak davomidagi tahlil, umumiy tahlil",
+        "D": "Semestr davomidagi tahlil, o‘quv yili yakunidagi tahlil"
+    },
+    {
+        "savol": "“O‘quv jarayonining borishi va natijasi haqida kunlik ma’lumot yig‘ib, yo‘l qo‘yilgan kamchiliklarning sabablarini aniqlashga qaratiladi”. Bu pedagogik jarayonnning qaysi tahliliga mansub?",
+        "A": "Kundalik tahlil",
+        "B": "Tizimli tahlil",
+        "C": "Davriy tahlil",
+        "D": "Yakuniy tahlil"
+    },
+    {
+        "savol": "“Ta’lim metodlarini to‘g‘ri uyg‘unlashtirish, o‘quvchilar tomonidan bilimlarning puxta o‘zlashtirilishiga erishish, ta’lim muassasasida innovatsion muhitni tashkil qilish”. Bu pedagogik jarayonnning qaysi tahliliga mansub?",
+        "A": "Tizimli tahlil",
+        "B": "Kundalik tahlil",
+        "C": "Yakuniy tahlil",
+        "D": "Davriy tahlil"
+    },
+    {
+        "savol": "“Asosiy natijalarga erishish yo‘llarini o‘rganishga qaratiladi, ma’lumotlar kundalik va tizimli tahlillar, fan o‘qituvchilarining, sinf rahbarlarining hisobotlaridan olinadi”, bu pedagogik jarayonnning qaysi tahliliga mansub?",
+        "A": "Yakuniy tahlil",
+        "B": "Davriy tahlil",
+        "C": "Kundalik tahlil",
+        "D": "Tizimli tahlil"
+    },
+    {
+        "savol": "Pedagoglarning malakasini oshirish qanday shakllarda amalga oshiriladi?",
+        "A": "Ta’lim tashkiloti doirasida va ta’lim tashkilotidan tashqarida",
+        "B": "Mahalliy davlat organlari va o‘quv markazlarida",
+        "C": "Ta’lim platformalari va tegishli o‘quv-metodik adabiyotlar yordamida",
+        "D": "Fanga tegishli darsliklar va ilg‘or tajribalarni o‘rganish orqali"
+    },
+    {
+        "savol": "Машғулотларда бирор мавзу yuzasidan ishtirokchilar o‘rtasida o‘zaro bahs uyushtirish, ularning fikr almashishlarini ta’minlashga xizmat qiladigan metod - .....",
+        "A": "“Debat”",
+        "B": "“T-jadvali”",
+        "C": "“Kichik эsse”",
+        "D": "“Aqliy hujum”"
+    },
+    {
+        "savol": "Kichik hajmli, эrkin baёn usuliga эga bo‘lib, o‘rganilaёtgan muammo ёki tahlil qilinaёtgan masala юzasidan shaxsiy taassurot va tasavurlarni ёzma ifodalashga xizmat qiladigan metod – .....",
+        "A": "“Kichik эsse”",
+        "B": "”Venn diagrammasi”",
+        "C": "“Klaster”",
+        "D": "“Nilufar guli”"
+    }
+]
